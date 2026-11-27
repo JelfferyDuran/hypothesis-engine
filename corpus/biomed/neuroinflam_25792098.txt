@@ -1,0 +1,117 @@
+# PMID 25792098 [neuroinflam]
+
+1. Lancet Neurol. 2015 Apr;14(4):388-405. doi: 10.1016/S1474-4422(15)70016-5.
+
+Neuroinflammation in Alzheimer's disease.
+
+Heneka MT(1), Carson MJ(2), El Khoury J(3), Landreth GE(4), Brosseron F(5), 
+Feinstein DL(6), Jacobs AH(7), Wyss-Coray T(8), Vitorica J(9), Ransohoff RM(10), 
+Herrup K(11), Frautschy SA(12), Finsen B(13), Brown GC(14), Verkhratsky A(15), 
+Yamanaka K(16), Koistinaho J(17), Latz E(18), Halle A(19), Petzold GC(20), Town 
+T(21), Morgan D(22), Shinohara ML(23), Perry VH(24), Holmes C(25), Bazan NG(26), 
+Brooks DJ(27), Hunot S(28), Joseph B(29), Deigendesch N(30), Garaschuk O(31), 
+Boddeke E(32), Dinarello CA(33), Breitner JC(34), Cole GM(12), Golenbock DT(35), 
+Kummer MP(36).
+
+Author information:
+(1)Department of Neurology, University Hospital Bonn, University of Bonn, Bonn, 
+Germany; German Center for Neurodegnerative Diseases (DZNE), Bonn, Germany. 
+Electronic address: michael.heneka@ukb.uni-bonn.de.
+(2)Division of Biomedical Sciences, Center for Glial-Neuronal Interactions, 
+University of California, Riverside, CA, USA.
+(3)Division of Infectious Diseases, Massachusetts General Hospital, Harvard 
+Medical School, Charlestown, MA, USA.
+(4)Alzheimer Research Laboratory, Department of Neurosciences, Case Western 
+Reserve University School of Medicine, Cleveland, OH, USA.
+(5)German Center for Neurodegnerative Diseases (DZNE), Bonn, Germany.
+(6)Department of Anesthesiology, University of Illinois, Chicago, IL, USA.
+(7)Department of Geriatrics, Johanniter Hospital, Bonn, Germany; European 
+Institute for Molecular Imaging (EIMI) at the Westfalian Wilhelms University 
+(WWU), Münster, Germany.
+(8)Department of Neurology and Neurological Sciences, Stanford University School 
+of Medicine, Stanford, CA, USA; Center for Tissue Regeneration, Repair, and 
+Restoration, VA Palo Alto Health Care System, Palo Alto, CA, USA.
+(9)Instituto de Biomedicina de Sevilla (IBIS), Hospital Universitario Virgen del 
+Rocio, Consejo Superior de Investigaciones Cientificas Universidad de Sevilla, 
+Sevilla, Spain.
+(10)Department of Neuroscience, Neuroinflammation Research Center, Lerner 
+Research Institute, Cleveland Clinic, Cleveland, OH, USA.
+(11)Division of Life Science, Hong Kong University of Science and Technology, 
+Hong Kong.
+(12)Department of Neurology, David Geffen School of Medicine at the University 
+of California, Los Angeles, the Geriatric, Research, and Clinical Center, 
+Greater Los Angeles Veterans Affairs Healthcare System, Los Angeles, CA, USA.
+(13)Institute of Molecular Medicine, University of Southern Denmark, Odense, 
+Denmark.
+(14)Department of Biochemistry, University of Cambridge, Cambridge, UK.
+(15)Faculty of Life Sciences, The University of Manchester, Manchester, UK; 
+Achucarro Center for Neuroscience, Basque Foundation for Science (IKERBASQUE), 
+Bilbao, Spain; Department of Neurosciences, University of the Basque Country 
+UPV/EHU (Euskal Herriko Unibertsitatea/Universidad del País Vasco) and CIBERNED 
+(Centro de Investigación Biomédica en Red sobre Enfermedades 
+Neurodegenerativas), Leioa, Spain.
+(16)Research Institute of Environmental Medicine, Nagoya University/RIKEN Brain 
+Science Institute, Wako-shi, Japan.
+(17)Department of Neurobiology, AI Virtanen Institute for Molecular Sciences, 
+University of Eastern Finland, Kuopio, Finland.
+(18)German Center for Neurodegnerative Diseases (DZNE), Bonn, Germany; Institute 
+of Innate Immunity, University of Bonn, Bonn, Germany; Department of 
+InfectiousDiseases and Immunology, University of Massachusetts Medical School, 
+Worcester, MA, USA.
+(19)Max-Planck Research Group Neuroimmunology, Center of Advanced European 
+Studies and Research (CAESAR), Bonn, Germany.
+(20)Department of Neurology, University Hospital Bonn, University of Bonn, Bonn, 
+Germany; German Center for Neurodegnerative Diseases (DZNE), Bonn, Germany.
+(21)Zilkha Neurogenetic Institute, Keck School of Medicine of the University of 
+Southern California, Los Angeles, CA, USA.
+(22)Department of Molecular Pharmacology and Physiology, Byrd Alzheimer's 
+Institute, University of South Florida College of Medicine, Tampa, FL, USA.
+(23)Department of Immunology, Duke University Medical Center, Durham, NC, USA.
+(24)School of Biological Sciences, Southampton General Hospital, Southampton, 
+UK.
+(25)Clinical and Experimental Science, University of Southampton, Southampton, 
+UK; Memory Assessment and Research Centre, Moorgreen Hospital, Southern Health 
+Foundation Trust, Southampton, UK.
+(26)Louisiana State University Neuroscience Center of Excellence, Louisiana 
+State University Health Sciences Center School of Medicine in New Orleans, LA, 
+USA.
+(27)Division of Experimental Medicine, Imperial College London, Hammersmith 
+Hospital, London, UK.
+(28)Centre National de la Recherche Scientifique (CNRS), UMR 7225, Experimental 
+Therapeutics of Neurodegeneration, Paris, France.
+(29)Department of Oncology Pathology, Cancer Centrum Karolinska, Karolinska 
+Institutet, Stockholm, Sweden.
+(30)Department of Cellular Microbiology, Max Planck Institute for Infection 
+Biology, Berlin, Germany.
+(31)Institute of Physiology II, Eberhard Karls University of Tübingen, Tübingen, 
+Germany.
+(32)Department of Neuroscience, University of Groningen, University Medical 
+Centre Groningen, Groningen, Netherlands.
+(33)Department of Medicine, University of Colorado Denver, Aurora, CO, USA.
+(34)Centre for Studies on Prevention of Alzheimer's Disease, Douglas Mental 
+Health University Institute, and the McGill University Faculty of Medicine, 
+Montreal, Quebec, Canada.
+(35)Department of InfectiousDiseases and Immunology, University of Massachusetts 
+Medical School, Worcester, MA, USA.
+(36)Department of Neurology, University Hospital Bonn, University of Bonn, Bonn, 
+Germany.
+
+Increasing evidence suggests that Alzheimer's disease pathogenesis is not 
+restricted to the neuronal compartment, but includes strong interactions with 
+immunological mechanisms in the brain. Misfolded and aggregated proteins bind to 
+pattern recognition receptors on microglia and astroglia, and trigger an innate 
+immune response characterised by release of inflammatory mediators, which 
+contribute to disease progression and severity. Genome-wide analysis suggests 
+that several genes that increase the risk for sporadic Alzheimer's disease 
+encode factors that regulate glial clearance of misfolded proteins and the 
+inflammatory reaction. External factors, including systemic inflammation and 
+obesity, are likely to interfere with immunological processes of the brain and 
+further promote disease progression. Modulation of risk factors and targeting of 
+these immune mechanisms could lead to future therapeutic or preventive 
+strategies for Alzheimer's disease.
+
+Copyright © 2015 Elsevier Ltd. All rights reserved.
+
+DOI: 10.1016/S1474-4422(15)70016-5
+PMCID: PMC5909703
+PMID: 25792098 [Indexed for MEDLINE]

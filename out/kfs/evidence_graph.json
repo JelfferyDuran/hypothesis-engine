@@ -1,0 +1,2425 @@
+{
+  "nodes": [
+    {
+      "id": "consumer reporting",
+      "sources": 4
+    },
+    {
+      "id": "debt collector",
+      "sources": 4
+    },
+    {
+      "id": "reporting agency",
+      "sources": 3
+    },
+    {
+      "id": "credit reporting",
+      "sources": 4
+    },
+    {
+      "id": "reporting agencies",
+      "sources": 3
+    },
+    {
+      "id": "agency receives",
+      "sources": 2
+    },
+    {
+      "id": "effective date",
+      "sources": 2
+    },
+    {
+      "id": "reporting act",
+      "sources": 3
+    },
+    {
+      "id": "fair credit",
+      "sources": 3
+    },
+    {
+      "id": "account",
+      "sources": 2
+    },
+    {
+      "id": "name",
+      "sources": 2
+    },
+    {
+      "id": "reinvestigation",
+      "sources": 2
+    },
+    {
+      "id": "person",
+      "sources": 2
+    },
+    {
+      "id": "accuracy",
+      "sources": 2
+    },
+    {
+      "id": "inaccurate",
+      "sources": 2
+    },
+    {
+      "id": "communication",
+      "sources": 2
+    },
+    {
+      "id": "dispute",
+      "sources": 3
+    },
+    {
+      "id": "statement",
+      "sources": 2
+    },
+    {
+      "id": "state",
+      "sources": 2
+    },
+    {
+      "id": "action",
+      "sources": 2
+    },
+    {
+      "id": "incomplete",
+      "sources": 2
+    },
+    {
+      "id": "address",
+      "sources": 2
+    },
+    {
+      "id": "reports",
+      "sources": 3
+    },
+    {
+      "id": "collection",
+      "sources": 3
+    },
+    {
+      "id": "notice",
+      "sources": 3
+    },
+    {
+      "id": "known",
+      "sources": 2
+    },
+    {
+      "id": "terms",
+      "sources": 2
+    },
+    {
+      "id": "copy",
+      "sources": 2
+    },
+    {
+      "id": "conduct",
+      "sources": 2
+    },
+    {
+      "id": "failure",
+      "sources": 2
+    },
+    {
+      "id": "furnishers",
+      "sources": 2
+    },
+    {
+      "id": "verification",
+      "sources": 2
+    },
+    {
+      "id": "written",
+      "sources": 2
+    },
+    {
+      "id": "obtain",
+      "sources": 2
+    },
+    {
+      "id": "period",
+      "sources": 4
+    },
+    {
+      "id": "current",
+      "sources": 3
+    },
+    {
+      "id": "status",
+      "sources": 3
+    },
+    {
+      "id": "creditor",
+      "sources": 4
+    },
+    {
+      "id": "statutory",
+      "sources": 3
+    },
+    {
+      "id": "amount",
+      "sources": 4
+    },
+    {
+      "id": "connection",
+      "sources": 4
+    },
+    {
+      "id": "expiration",
+      "sources": 4
+    },
+    {
+      "id": "information",
+      "sources": 6
+    }
+  ],
+  "edges": [
+    {
+      "source": "account",
+      "target": "amount",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "account",
+      "target": "connection",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "account",
+      "target": "consumer reporting",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "account",
+      "target": "credit reporting",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "account",
+      "target": "information",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "account",
+      "target": "reports",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amount",
+      "target": "connection",
+      "weight": 4,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amount",
+      "target": "consumer reporting",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amount",
+      "target": "copy",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amount",
+      "target": "credit reporting",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amount",
+      "target": "creditor",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amount",
+      "target": "current",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amount",
+      "target": "information",
+      "weight": 4,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amount",
+      "target": "known",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amount",
+      "target": "name",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amount",
+      "target": "reports",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amount",
+      "target": "state",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amount",
+      "target": "statement",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amount",
+      "target": "status",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "connection",
+      "target": "consumer reporting",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "connection",
+      "target": "copy",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "connection",
+      "target": "credit reporting",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "connection",
+      "target": "creditor",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "connection",
+      "target": "current",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "connection",
+      "target": "information",
+      "weight": 4,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "connection",
+      "target": "known",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "connection",
+      "target": "name",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "connection",
+      "target": "reports",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "connection",
+      "target": "state",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "connection",
+      "target": "statement",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "connection",
+      "target": "status",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "consumer reporting",
+      "target": "credit reporting",
+      "weight": 4,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "consumer reporting",
+      "target": "creditor",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "consumer reporting",
+      "target": "current",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "consumer reporting",
+      "target": "information",
+      "weight": 4,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "consumer reporting",
+      "target": "reporting agencies",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "consumer reporting",
+      "target": "reports",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "consumer reporting",
+      "target": "status",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "consumer reporting",
+      "target": "terms",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "copy",
+      "target": "creditor",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "copy",
+      "target": "current",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "copy",
+      "target": "information",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "copy",
+      "target": "name",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "copy",
+      "target": "statement",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "credit reporting",
+      "target": "creditor",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "credit reporting",
+      "target": "current",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "credit reporting",
+      "target": "information",
+      "weight": 4,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "credit reporting",
+      "target": "reporting agencies",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "credit reporting",
+      "target": "reports",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "credit reporting",
+      "target": "status",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "credit reporting",
+      "target": "terms",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "creditor",
+      "target": "current",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "creditor",
+      "target": "information",
+      "weight": 4,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "creditor",
+      "target": "known",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "creditor",
+      "target": "name",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "creditor",
+      "target": "reporting agencies",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "creditor",
+      "target": "reports",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "creditor",
+      "target": "state",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "creditor",
+      "target": "statement",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "creditor",
+      "target": "status",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "current",
+      "target": "information",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "current",
+      "target": "name",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "current",
+      "target": "reporting agencies",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "current",
+      "target": "statement",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "current",
+      "target": "status",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "current",
+      "target": "terms",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "information",
+      "target": "known",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "information",
+      "target": "name",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "information",
+      "target": "reporting agencies",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "information",
+      "target": "reports",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "information",
+      "target": "state",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "information",
+      "target": "statement",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "information",
+      "target": "status",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "information",
+      "target": "terms",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "known",
+      "target": "state",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "known",
+      "target": "status",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "name",
+      "target": "statement",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "reporting agencies",
+      "target": "reports",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "reporting agencies",
+      "target": "status",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "reporting agencies",
+      "target": "terms",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "state",
+      "target": "status",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "status",
+      "target": "terms",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "action",
+      "target": "amount",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "action",
+      "target": "collection",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "action",
+      "target": "connection",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "action",
+      "target": "debt collector",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "action",
+      "target": "expiration",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "action",
+      "target": "information",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "action",
+      "target": "statutory",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amount",
+      "target": "collection",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amount",
+      "target": "debt collector",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amount",
+      "target": "expiration",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amount",
+      "target": "period",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amount",
+      "target": "statutory",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "collection",
+      "target": "connection",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "collection",
+      "target": "debt collector",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "collection",
+      "target": "expiration",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "collection",
+      "target": "information",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "collection",
+      "target": "period",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "collection",
+      "target": "statutory",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "connection",
+      "target": "debt collector",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "connection",
+      "target": "expiration",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "connection",
+      "target": "period",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "connection",
+      "target": "statutory",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "consumer reporting",
+      "target": "debt collector",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "consumer reporting",
+      "target": "expiration",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "consumer reporting",
+      "target": "fair credit",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "consumer reporting",
+      "target": "period",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "consumer reporting",
+      "target": "reporting act",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "consumer reporting",
+      "target": "reporting agency",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "credit reporting",
+      "target": "debt collector",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "credit reporting",
+      "target": "expiration",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "credit reporting",
+      "target": "fair credit",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "credit reporting",
+      "target": "period",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "credit reporting",
+      "target": "reporting act",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "credit reporting",
+      "target": "reporting agency",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "debt collector",
+      "target": "expiration",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "debt collector",
+      "target": "fair credit",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "debt collector",
+      "target": "information",
+      "weight": 4,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "debt collector",
+      "target": "period",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "debt collector",
+      "target": "reporting act",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "debt collector",
+      "target": "reporting agency",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "debt collector",
+      "target": "reports",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "debt collector",
+      "target": "statutory",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "expiration",
+      "target": "fair credit",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "expiration",
+      "target": "information",
+      "weight": 4,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "expiration",
+      "target": "period",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "expiration",
+      "target": "reporting act",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "expiration",
+      "target": "reporting agency",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "expiration",
+      "target": "statutory",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "fair credit",
+      "target": "information",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "fair credit",
+      "target": "period",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "fair credit",
+      "target": "reporting act",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "fair credit",
+      "target": "reporting agency",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "fair credit",
+      "target": "reports",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "information",
+      "target": "period",
+      "weight": 4,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "information",
+      "target": "reporting act",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "information",
+      "target": "reporting agency",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "information",
+      "target": "statutory",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "period",
+      "target": "reporting act",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "period",
+      "target": "reporting agency",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "period",
+      "target": "reports",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "period",
+      "target": "statutory",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "reporting act",
+      "target": "reporting agency",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "reporting act",
+      "target": "reports",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "reporting agency",
+      "target": "reports",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "accuracy",
+      "target": "agency receives",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "accuracy",
+      "target": "consumer reporting",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "accuracy",
+      "target": "credit reporting",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "accuracy",
+      "target": "dispute",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "accuracy",
+      "target": "fair credit",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "accuracy",
+      "target": "furnishers",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "accuracy",
+      "target": "inaccurate",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "accuracy",
+      "target": "incomplete",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "accuracy",
+      "target": "information",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "accuracy",
+      "target": "notice",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "accuracy",
+      "target": "period",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "accuracy",
+      "target": "reinvestigation",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "accuracy",
+      "target": "reporting act",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "accuracy",
+      "target": "reporting agencies",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "accuracy",
+      "target": "reporting agency",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "address",
+      "target": "current",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "address",
+      "target": "dispute",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "address",
+      "target": "expiration",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "address",
+      "target": "information",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "address",
+      "target": "notice",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "address",
+      "target": "period",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "agency receives",
+      "target": "consumer reporting",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "agency receives",
+      "target": "credit reporting",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "agency receives",
+      "target": "dispute",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "agency receives",
+      "target": "fair credit",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "agency receives",
+      "target": "furnishers",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "agency receives",
+      "target": "inaccurate",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "agency receives",
+      "target": "incomplete",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "agency receives",
+      "target": "information",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "agency receives",
+      "target": "notice",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "agency receives",
+      "target": "period",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "agency receives",
+      "target": "reinvestigation",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "agency receives",
+      "target": "reporting act",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "agency receives",
+      "target": "reporting agencies",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "agency receives",
+      "target": "reporting agency",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "conduct",
+      "target": "expiration",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "conduct",
+      "target": "failure",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "conduct",
+      "target": "information",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "conduct",
+      "target": "person",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "conduct",
+      "target": "status",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "consumer reporting",
+      "target": "dispute",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "consumer reporting",
+      "target": "furnishers",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "consumer reporting",
+      "target": "inaccurate",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "consumer reporting",
+      "target": "incomplete",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "consumer reporting",
+      "target": "notice",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "consumer reporting",
+      "target": "reinvestigation",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "credit reporting",
+      "target": "dispute",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "credit reporting",
+      "target": "furnishers",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "credit reporting",
+      "target": "inaccurate",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "credit reporting",
+      "target": "incomplete",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "credit reporting",
+      "target": "notice",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "credit reporting",
+      "target": "reinvestigation",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "current",
+      "target": "dispute",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "current",
+      "target": "expiration",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "current",
+      "target": "notice",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "current",
+      "target": "period",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "dispute",
+      "target": "expiration",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "dispute",
+      "target": "fair credit",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "dispute",
+      "target": "furnishers",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "dispute",
+      "target": "inaccurate",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "dispute",
+      "target": "incomplete",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "dispute",
+      "target": "information",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "dispute",
+      "target": "notice",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "dispute",
+      "target": "period",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "dispute",
+      "target": "reinvestigation",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "dispute",
+      "target": "reporting act",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "dispute",
+      "target": "reporting agencies",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "dispute",
+      "target": "reporting agency",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "expiration",
+      "target": "failure",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "expiration",
+      "target": "notice",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "expiration",
+      "target": "person",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "expiration",
+      "target": "status",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "failure",
+      "target": "information",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "failure",
+      "target": "person",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "failure",
+      "target": "status",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "fair credit",
+      "target": "furnishers",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "fair credit",
+      "target": "inaccurate",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "fair credit",
+      "target": "incomplete",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "fair credit",
+      "target": "notice",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "fair credit",
+      "target": "reinvestigation",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "fair credit",
+      "target": "reporting agencies",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "furnishers",
+      "target": "inaccurate",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "furnishers",
+      "target": "incomplete",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "furnishers",
+      "target": "information",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "furnishers",
+      "target": "notice",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "furnishers",
+      "target": "period",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "furnishers",
+      "target": "reinvestigation",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "furnishers",
+      "target": "reporting act",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "furnishers",
+      "target": "reporting agencies",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "furnishers",
+      "target": "reporting agency",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "inaccurate",
+      "target": "incomplete",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "inaccurate",
+      "target": "information",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "inaccurate",
+      "target": "notice",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "inaccurate",
+      "target": "period",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "inaccurate",
+      "target": "reinvestigation",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "inaccurate",
+      "target": "reporting act",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "inaccurate",
+      "target": "reporting agencies",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "inaccurate",
+      "target": "reporting agency",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "incomplete",
+      "target": "information",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "incomplete",
+      "target": "notice",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "incomplete",
+      "target": "period",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "incomplete",
+      "target": "reinvestigation",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "incomplete",
+      "target": "reporting act",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "incomplete",
+      "target": "reporting agencies",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "incomplete",
+      "target": "reporting agency",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "information",
+      "target": "notice",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "information",
+      "target": "person",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "information",
+      "target": "reinvestigation",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "notice",
+      "target": "period",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "notice",
+      "target": "reinvestigation",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "notice",
+      "target": "reporting act",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "notice",
+      "target": "reporting agencies",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "notice",
+      "target": "reporting agency",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "period",
+      "target": "reinvestigation",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "period",
+      "target": "reporting agencies",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "person",
+      "target": "status",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "reinvestigation",
+      "target": "reporting act",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "reinvestigation",
+      "target": "reporting agencies",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "reinvestigation",
+      "target": "reporting agency",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "reporting act",
+      "target": "reporting agencies",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "reporting agencies",
+      "target": "reporting agency",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "accuracy",
+      "target": "debt collector",
+      "weight": 1,
+      "polarity": "raise",
+      "explicit": 1
+    },
+    {
+      "source": "creditor",
+      "target": "debt collector",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "creditor",
+      "target": "dispute",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "creditor",
+      "target": "notice",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "creditor",
+      "target": "period",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "creditor",
+      "target": "verification",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "debt collector",
+      "target": "dispute",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "debt collector",
+      "target": "notice",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "debt collector",
+      "target": "verification",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "dispute",
+      "target": "verification",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "information",
+      "target": "verification",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "notice",
+      "target": "verification",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "period",
+      "target": "verification",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amount",
+      "target": "communication",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amount",
+      "target": "effective date",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amount",
+      "target": "obtain",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amount",
+      "target": "written",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "collection",
+      "target": "communication",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "collection",
+      "target": "creditor",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "collection",
+      "target": "effective date",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "collection",
+      "target": "obtain",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "collection",
+      "target": "written",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "communication",
+      "target": "connection",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "communication",
+      "target": "creditor",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "communication",
+      "target": "debt collector",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "communication",
+      "target": "effective date",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "communication",
+      "target": "expiration",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "communication",
+      "target": "information",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "communication",
+      "target": "obtain",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "communication",
+      "target": "statutory",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "communication",
+      "target": "written",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "connection",
+      "target": "effective date",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "connection",
+      "target": "obtain",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "connection",
+      "target": "written",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "creditor",
+      "target": "effective date",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "creditor",
+      "target": "expiration",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "creditor",
+      "target": "obtain",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "creditor",
+      "target": "statutory",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "creditor",
+      "target": "written",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "debt collector",
+      "target": "effective date",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "debt collector",
+      "target": "obtain",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "debt collector",
+      "target": "written",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "effective date",
+      "target": "expiration",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "effective date",
+      "target": "information",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "effective date",
+      "target": "obtain",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "effective date",
+      "target": "statutory",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 2
+    },
+    {
+      "source": "effective date",
+      "target": "written",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "expiration",
+      "target": "obtain",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "expiration",
+      "target": "written",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "information",
+      "target": "obtain",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "information",
+      "target": "written",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "obtain",
+      "target": "statutory",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "obtain",
+      "target": "written",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "statutory",
+      "target": "written",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    }
+  ]
+}

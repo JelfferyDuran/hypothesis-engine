@@ -1,0 +1,5 @@
+Complement-mediated synapse loss in Alzheimer's disease: mechanisms and involvement of risk factors.
+
+PMID: 38129195 | 2024 | Trends in neurosciences
+
+The complement system is increasingly recognized as a key player in the synapse loss and cognitive impairments observed in Alzheimer's disease (AD). In particular, the process of complement-dependent synaptic pruning through phagocytosis is over-activated in AD brains, driving detrimental excessive synapse elimination and contributing to synapse loss, which is the strongest neurobiological correlate of cognitive impairments in AD. Herein we review recent advances in characterizing complement-mediated synapse loss in AD, summarize the underlying mechanisms, and discuss the possible involvement of AD risk factors such as aging and various risk genes. We conclude with an overview of key questions that remain to be addressed.

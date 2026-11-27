@@ -1,0 +1,19 @@
+15 U.S. Code section 1681s-2 - Responsibilities of furnishers of information to consumer reporting agencies
+
+Source: Fair Credit Reporting Act, U.S. Code Title 15, Chapter 41, Subchapter III, section 1681s-2.
+
+(a) Duty of furnishers of information to provide accurate information.
+
+(1) Prohibition. (A) Reporting information with actual knowledge of errors. A person shall not furnish any information relating to a consumer to any consumer reporting agency if the person knows or has reasonable cause to believe that the information is inaccurate. (B) Reporting information after notice and confirmation of errors. A person shall not furnish information relating to a consumer to any consumer reporting agency if the person has been notified by the consumer, at the address specified by the person for such notices, that specific information is inaccurate, and the information is, in fact, inaccurate. (C) No address requirement. A person who clearly and conspicuously specifies to the consumer an address for notices shall not be subject to subparagraph (A); however, nothing in subparagraph (B) shall require a person to specify such an address. (D) Definition. The term reasonable cause to believe that the information is inaccurate means having specific knowledge, other than solely allegations by the consumer, that would cause a reasonable person to have substantial doubts about the accuracy of the information.
+
+(2) Duty to provide notice of dispute. If a person who furnishes information to a consumer reporting agency determines that the information is incomplete or inaccurate, and the person submits a correction, the person shall provide notice of that determination to the consumer reporting agency.
+
+(3) Duty to provide notice of delinquency of accounts. Any person who furnishes information to a consumer reporting agency regarding a delinquent account being placed for collection, charged to profit or loss, or subjected to any similar action shall, not later than 90 days after furnishing the information, notify the agency of the date of delinquency of the account.
+
+(4) Duty to provide notice of identity theft. A person who furnishes information to a consumer reporting agency shall not furnish information that it has been notified is the result of identity theft, and shall promptly notify the agency of the identity theft upon determination, in accordance with the requirements of this section.
+
+(5) Duty to investigate. A person who receives from a consumer reporting agency notice of a dispute concerning the completeness or accuracy of any information furnished by that person shall conduct an investigation with respect to the disputed information; review all relevant information provided by the consumer reporting agency; and report the results of the investigation to the consumer reporting agency. If the investigation finds that the information is incomplete or inaccurate, the person shall report those results to all other consumer reporting agencies to which the person furnished the information.
+
+The furnisher must complete the investigation and report the results to the consumer reporting agency before the end of the 30-day period beginning on the date the agency receives the notice of dispute. The furnisher must modify, delete, or permanently block the reporting of the disputed information if the information is found to be inaccurate or incomplete or cannot be verified. A furnisher that knowingly or intentionally fails to comply with this section is liable to the consumer.
+
+The accuracy obligation of the furnisher is the legal engine that drives the consumer dispute: when a debt collector or creditor reports information it cannot verify, the inaccurate item remains on the consumer report until the furnisher corrects or deletes it. Accuracy, verification, and the reinvestigation duty are therefore the central duties that a credit repair workflow tests through dispute letters and validation demands.

@@ -1,0 +1,4 @@
+# No external dependencies. The engine is pure Python standard library.
+#
+# make_card.py (the PNG result-card renderer) additionally needs Pillow:
+#   pip install pillow

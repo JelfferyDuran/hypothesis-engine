@@ -1,0 +1,55 @@
+# PMID 20083042 [tau]
+
+1. Lancet Neurol. 2010 Jan;9(1):119-28. doi: 10.1016/S1474-4422(09)70299-6.
+
+Hypothetical model of dynamic biomarkers of the Alzheimer's pathological 
+cascade.
+
+Jack CR Jr(1), Knopman DS, Jagust WJ, Shaw LM, Aisen PS, Weiner MW, Petersen RC, 
+Trojanowski JQ.
+
+Author information:
+(1)Department of Radiology, Mayo Clinic, Rochester, MN 55905, USA. jack.cliff 
+ord@mayo.edu
+
+Currently available evidence strongly supports the position that the initiating 
+event in Alzheimer's disease (AD) is related to abnormal processing of 
+beta-amyloid (Abeta) peptide, ultimately leading to formation of Abeta plaques 
+in the brain. This process occurs while individuals are still cognitively 
+normal. Biomarkers of brain beta-amyloidosis are reductions in CSF Abeta(42) and 
+increased amyloid PET tracer retention. After a lag period, which varies from 
+patient to patient, neuronal dysfunction and neurodegeneration become the 
+dominant pathological processes. Biomarkers of neuronal injury and 
+neurodegeneration are increased CSF tau and structural MRI measures of cerebral 
+atrophy. Neurodegeneration is accompanied by synaptic dysfunction, which is 
+indicated by decreased fluorodeoxyglucose uptake on PET. We propose a model that 
+relates disease stage to AD biomarkers in which Abeta biomarkers become abnormal 
+first, before neurodegenerative biomarkers and cognitive symptoms, and 
+neurodegenerative biomarkers become abnormal later, and correlate with clinical 
+symptom severity.
+
+Copyright 2010 Elsevier Ltd. All rights reserved.
+
+DOI: 10.1016/S1474-4422(09)70299-6
+PMCID: PMC2819840
+PMID: 20083042 [Indexed for MEDLINE]
+
+Conflict of interest statement: Conflicts of interest CRJ is an investigator in 
+clinical trials sponsored by Pfizer and Baxter, and consults for Elan and Lilly. 
+DSK has served on a data and safety monitoring board for Lilly, has been a 
+consultant for GlaxoSmithKline, and receives grant funding for clinical trials 
+by Baxter, Elan, and Forest. WJJ has consulted for Genentech, Synarc, Elan 
+Pharmaceuticals, Ceregene, Schering Plough, Merck & Co, and Lilly. LMS has 
+consulted for Pfizer. PSA has consulted for Elan, Wyeth, Eisai, Neurochem, 
+Schering-Plough, Bristol-Myers-Squibb, Lilly, Neurophase, Merck, Roche, Amgen, 
+Genentech, Abbott, Pfizer, Novartis, and Medivation, has stock options with 
+Medivation and Neurophase, and has received grant support from Pfizer, Baxter, 
+and Neuro-Hitech. MWW has been on the scientific advisory boards for the 
+Alzheimer’s Study Group, Bayer Schering Pharma, Lilly, CoMentis, Neurochem, 
+Eisai, Avid, Aegis, Genentech, Allergan, Bristol-Myers Squibb, Forest, Pfizer, 
+McKinsey, Mitsubishi, and Novartis, has received travel funding from Nestlé, 
+honoraria from BOLT International, commercial research support from Merck and 
+Avid, and has stock options in Synarc and Elan. RCP has been a chair, member of 
+the safety monitoring committee, and consultant for Elan, has chaired a data 
+monitoring committee for Wyeth, and has been a consultant for GE Healthcare. JQT 
+has received lecture honoraria from Wyeth, Pfizer, and Takeda.

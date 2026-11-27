@@ -1,0 +1,94 @@
+# PMID 35063084 [tau]
+
+1. Cell. 2022 Feb 17;185(4):712-728.e14. doi: 10.1016/j.cell.2021.12.041. Epub
+2022  Jan 20.
+
+Tau interactome maps synaptic and mitochondrial processes associated with 
+neurodegeneration.
+
+Tracy TE(1), Madero-Pérez J(2), Swaney DL(3), Chang TS(4), Moritz M(5), Konrad 
+C(6), Ward ME(7), Stevenson E(8), Hüttenhain R(8), Kauwe G(9), Mercedes M(10), 
+Sweetland-Martin L(10), Chen X(7), Mok SA(11), Wong MY(10), Telpoukhovskaia 
+M(7), Min SW(7), Wang C(7), Sohn PD(7), Martin J(7), Zhou Y(7), Luo W(10), 
+Trojanowski JQ(12), Lee VMY(12), Gong S(10), Manfredi G(6), Coppola G(13), 
+Krogan NJ(8), Geschwind DH(14), Gan L(15).
+
+Author information:
+(1)Gladstone Institutes, San Francisco, CA 94158, USA; Buck Institute for 
+Research on Aging, Novato, CA 94945, USA. Electronic address: 
+ttracy@buckinstitute.org.
+(2)Helen and Robert Appel Alzheimer Disease Research Institute, Feil Family 
+Brain and Mind Research Institute, Weill Cornell Medicine, New York, NY 10021, 
+USA. Electronic address: jem4002@med.cornell.edu.
+(3)Gladstone Institutes, San Francisco, CA 94158, USA; Department of Cellular 
+and Molecular Pharmacology, University of California, San Francisco, CA 94158, 
+USA; Quantitative Biosciences Institute (QBI), University of California, San 
+Francisco, San Francisco, CA 94158, USA. Electronic address: 
+danielle.swaney@gladstone.ucsf.edu.
+(4)Department of Neurology, Movement Disorders Program and Program in 
+Neurogenetics, David Geffen School of Medicine, University of California, Los 
+Angeles, CA 90095, USA.
+(5)Department of Cellular and Molecular Pharmacology, University of California, 
+San Francisco, CA 94158, USA.
+(6)Feil Family Brain and Mind Research Institute, Weill Cornell Medicine, New 
+York, NY 10065, USA.
+(7)Gladstone Institutes, San Francisco, CA 94158, USA.
+(8)Gladstone Institutes, San Francisco, CA 94158, USA; Department of Cellular 
+and Molecular Pharmacology, University of California, San Francisco, CA 94158, 
+USA; Quantitative Biosciences Institute (QBI), University of California, San 
+Francisco, San Francisco, CA 94158, USA.
+(9)Buck Institute for Research on Aging, Novato, CA 94945, USA.
+(10)Helen and Robert Appel Alzheimer Disease Research Institute, Feil Family 
+Brain and Mind Research Institute, Weill Cornell Medicine, New York, NY 10021, 
+USA.
+(11)Department of Biochemistry, University of Alberta, Edmonton, AB T6G 2R3, 
+Canada.
+(12)Center for Neurodegenerative Disease Research, School of Medicine, 
+University of Pennsylvania, Philadelphia, PA 19104, USA.
+(13)Department of Neurology, Movement Disorders Program and Program in 
+Neurogenetics, David Geffen School of Medicine, University of California, Los 
+Angeles, CA 90095, USA; Department of Psychiatry, Semel Institute for 
+Neuroscience and Human Behavior, University of California, Los Angeles, CA 
+90095, USA.
+(14)Department of Neurology, Movement Disorders Program and Program in 
+Neurogenetics, David Geffen School of Medicine, University of California, Los 
+Angeles, CA 90095, USA; Department of Human Genetics, David Geffen School of 
+Medicine, University of California, Los Angeles, Los Angeles, CA 90095, USA; 
+Institute of Precision Health, University of California, Los Angeles, Los 
+Angeles, CA 90095, USA.
+(15)Helen and Robert Appel Alzheimer Disease Research Institute, Feil Family 
+Brain and Mind Research Institute, Weill Cornell Medicine, New York, NY 10021, 
+USA. Electronic address: lig2033@med.cornell.edu.
+
+Comment in
+    Trends Neurosci. 2022 May;45(5):339-341. doi: 10.1016/j.tins.2022.02.004.
+
+Tau (MAPT) drives neuronal dysfunction in Alzheimer disease (AD) and other 
+tauopathies. To dissect the underlying mechanisms, we combined an engineered 
+ascorbic acid peroxidase (APEX) approach with quantitative affinity purification 
+mass spectrometry (AP-MS) followed by proximity ligation assay (PLA) to 
+characterize Tau interactomes modified by neuronal activity and mutations that 
+cause frontotemporal dementia (FTD) in human induced pluripotent stem cell 
+(iPSC)-derived neurons. We established interactions of Tau with presynaptic 
+vesicle proteins during activity-dependent Tau secretion and mapped the 
+Tau-binding sites to the cytosolic domains of integral synaptic vesicle 
+proteins. We showed that FTD mutations impair bioenergetics and markedly 
+diminished Tau's interaction with mitochondria proteins, which were 
+downregulated in AD brains of multiple cohorts and correlated with disease 
+severity. These multimodal and dynamic Tau interactomes with exquisite spatial 
+resolution shed light on Tau's role in neuronal function and disease and 
+highlight potential therapeutic targets to block Tau-mediated pathogenesis.
+
+Copyright © 2021 The Author(s). Published by Elsevier Inc. All rights reserved.
+
+DOI: 10.1016/j.cell.2021.12.041
+PMCID: PMC8857049
+PMID: 35063084 [Indexed for MEDLINE]
+
+Conflict of interest statement: Declaration of interests L.G. is a founder of 
+Aeton Therapeutics. N.J.K. received research support from Vir Biotechnology and 
+F. Hoffmann-La Roche; has consulting agreements with the Icahn School of 
+Medicine at Mount Sinai, New York, Maze Therapeutics, and Interline 
+Therapeutics; is a shareholder in Tenaya Therapeutics, Maze Therapeutics, and 
+Interline Therapeutics; and is a financially compensated Scientific Advisory 
+Board Member for GEn1E Life sciences.

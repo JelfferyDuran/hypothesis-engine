@@ -1,0 +1,456 @@
+[
+  {
+    "id": "H001",
+    "type": "contested",
+    "subject": "dysbiosis",
+    "object": "microbial",
+    "statement": "The effect of \"dysbiosis\" on \"microbial\" is contested",
+    "rationale": "1 raising vs 1 lowering statement(s) across 2 source(s).",
+    "support_docs": 2,
+    "explicit_claims": 2,
+    "polarity": {
+      "raise": 1,
+      "lower": 1,
+      "assoc": 1
+    },
+    "confidence": 0.516,
+    "novelty": 0.833,
+    "research_value": 0.683,
+    "evidence": [
+      {
+        "doc": "pm_41010510",
+        "polarity": "-",
+        "subj": "dysbiosis",
+        "obj": "microbial",
+        "verb": "reduced",
+        "sentence": "Individuals with ASD commonly exhibit gut dysbiosis characterized by reduced microbial diversity (notably lower Bifidobacterium and Firmicutes) and overpresentation of potentially pathogenic taxa (e.g., Clostridia, Desulfovibrio, Enterobacteriaceae)."
+      },
+      {
+        "doc": "pm_41010510",
+        "polarity": "0",
+        "subj": "dysbiosis",
+        "obj": "microbial",
+        "verb": "is associated with",
+        "sentence": "Dysbiosis is associated with increased intestinal permeability (\"leaky gut\") and newly activated and altered microbial metabolite profiles, such as short-chain fatty acids (SCFAs) and lipopolysaccharides (LPSs)."
+      },
+      {
+        "doc": "pm_41010510",
+        "polarity": "+",
+        "subj": "dysbiosis",
+        "obj": "microbial",
+        "verb": "increased",
+        "sentence": "Dysbiosis is associated with increased intestinal permeability (\"leaky gut\") and newly activated and altered microbial metabolite profiles, such as short-chain fatty acids (SCFAs) and lipopolysaccharides (LPSs)."
+      }
+    ],
+    "falsification_test": "Design a head-to-head experiment holding context constant; the contested relation resolves to whichever direction replicates."
+  },
+  {
+    "id": "H002",
+    "type": "contested",
+    "subject": "amyloid-beta",
+    "object": "memory",
+    "statement": "The effect of \"amyloid-beta\" on \"memory\" is contested",
+    "rationale": "1 raising vs 1 lowering statement(s) across 1 source(s).",
+    "support_docs": 1,
+    "explicit_claims": 2,
+    "polarity": {
+      "raise": 1,
+      "lower": 1,
+      "assoc": 0
+    },
+    "confidence": 0.422,
+    "novelty": 1.0,
+    "research_value": 0.681,
+    "evidence": [
+      {
+        "doc": "pm_16541076",
+        "polarity": "-",
+        "subj": "amyloid-beta",
+        "obj": "memory",
+        "verb": "impairs",
+        "sentence": "A specific amyloid-beta protein assembly in the brain impairs memory."
+      },
+      {
+        "doc": "pm_16541076",
+        "polarity": "+",
+        "subj": "memory",
+        "obj": "amyloid-beta",
+        "verb": "caused",
+        "sentence": "We found that memory deficits in middle-aged Tg2576 mice are caused by the extracellular accumulation of a 56-kDa soluble amyloid-beta assembly, which we term Abeta 56 (Abeta star 56)."
+      }
+    ],
+    "falsification_test": "Design a head-to-head experiment holding context constant; the contested relation resolves to whichever direction replicates."
+  },
+  {
+    "id": "H003",
+    "type": "contested",
+    "subject": "nervous system",
+    "object": "neurodegenerative diseases",
+    "statement": "The effect of \"nervous system\" on \"neurodegenerative diseases\" is contested",
+    "rationale": "1 raising vs 1 lowering statement(s) across 6 source(s).",
+    "support_docs": 6,
+    "explicit_claims": 2,
+    "polarity": {
+      "raise": 1,
+      "lower": 1,
+      "assoc": 0
+    },
+    "confidence": 0.727,
+    "novelty": 0.167,
+    "research_value": 0.55,
+    "evidence": [
+      {
+        "doc": "pm_37269968",
+        "polarity": "+",
+        "subj": "nervous system",
+        "obj": "neurodegenerative diseases",
+        "verb": "induce",
+        "sentence": "Misfolded proteins in the central nervous system can induce oxidative damage, which can contribute to neurodegenerative diseases in the mitochondria."
+      },
+      {
+        "doc": "pm_37269968",
+        "polarity": "-",
+        "subj": "nervous system",
+        "obj": "neurodegenerative diseases",
+        "verb": "damage",
+        "sentence": "Misfolded proteins in the central nervous system can induce oxidative damage, which can contribute to neurodegenerative diseases in the mitochondria."
+      }
+    ],
+    "falsification_test": "Design a head-to-head experiment holding context constant; the contested relation resolves to whichever direction replicates."
+  },
+  {
+    "id": "H004",
+    "type": "causal",
+    "subject": "abeta",
+    "object": "memory",
+    "statement": "\"abeta\" suppresses \"memory\"",
+    "rationale": "2 directional statement(s) across 1 source(s); net polarity -.",
+    "support_docs": 1,
+    "explicit_claims": 2,
+    "polarity": {
+      "raise": 0,
+      "lower": 2,
+      "assoc": 0
+    },
+    "confidence": 0.222,
+    "novelty": 1.0,
+    "research_value": 0.549,
+    "evidence": [
+      {
+        "doc": "pm_16541076",
+        "polarity": "-",
+        "subj": "abeta",
+        "obj": "memory",
+        "verb": "impaired",
+        "sentence": "Abeta 56 purified from the brains of impaired Tg2576 mice disrupts memory when administered to young rats."
+      },
+      {
+        "doc": "pm_16541076",
+        "polarity": "-",
+        "subj": "abeta",
+        "obj": "memory",
+        "verb": "impairs",
+        "sentence": "We propose that Abeta 56 impairs memory independently of plaques or neuronal loss, and may contribute to cognitive deficits associated with Alzheimer's disease."
+      }
+    ],
+    "falsification_test": "Perturb the subject (knock-down / over-express / dose) and measure the object in a controlled assay; the claim fails if the effect is absent."
+  },
+  {
+    "id": "H005",
+    "type": "causal",
+    "subject": "autophagy",
+    "object": "hippocampal",
+    "statement": "\"autophagy\" suppresses \"hippocampal\"",
+    "rationale": "1 directional statement(s) across 1 source(s); net polarity -.",
+    "support_docs": 1,
+    "explicit_claims": 1,
+    "polarity": {
+      "raise": 0,
+      "lower": 1,
+      "assoc": 0
+    },
+    "confidence": 0.172,
+    "novelty": 1.0,
+    "research_value": 0.523,
+    "evidence": [
+      {
+        "doc": "pm_39097923",
+        "polarity": "-",
+        "subj": "hippocampal",
+        "obj": "autophagy",
+        "verb": "attenuated",
+        "sentence": "In hippocampal neuronal AD model, HKL increased neuronal activity, attenuated neuronal apoptosis and Aβ aggregation, activated SIRT3 and mitochondrial autophagy, reduced mitochondrial and neuronal ROS, and elevated mitochondrial membrane potential."
+      }
+    ],
+    "falsification_test": "Perturb the subject (knock-down / over-express / dose) and measure the object in a controlled assay; the claim fails if the effect is absent."
+  },
+  {
+    "id": "H006",
+    "type": "causal",
+    "subject": "autophagy",
+    "object": "neuronal damage",
+    "statement": "\"autophagy\" suppresses \"neuronal damage\"",
+    "rationale": "1 directional statement(s) across 1 source(s); net polarity -.",
+    "support_docs": 1,
+    "explicit_claims": 1,
+    "polarity": {
+      "raise": 0,
+      "lower": 1,
+      "assoc": 0
+    },
+    "confidence": 0.172,
+    "novelty": 1.0,
+    "research_value": 0.519,
+    "evidence": [
+      {
+        "doc": "pm_39097923",
+        "polarity": "-",
+        "subj": "autophagy",
+        "obj": "neuronal damage",
+        "verb": "mitigate",
+        "sentence": "HKL activates SIRT3-mediated mitochondrial autophagy to mitigate hippocampal neuronal damage in AD."
+      }
+    ],
+    "falsification_test": "Perturb the subject (knock-down / over-express / dose) and measure the object in a controlled assay; the claim fails if the effect is absent."
+  },
+  {
+    "id": "H007",
+    "type": "causal",
+    "subject": "complement system",
+    "object": "synapses",
+    "statement": "\"complement system\" promotes \"synapses\"",
+    "rationale": "1 directional statement(s) across 2 source(s); net polarity +.",
+    "support_docs": 2,
+    "explicit_claims": 1,
+    "polarity": {
+      "raise": 1,
+      "lower": 0,
+      "assoc": 0
+    },
+    "confidence": 0.266,
+    "novelty": 0.833,
+    "research_value": 0.516,
+    "evidence": [
+      {
+        "doc": "pm_40713246",
+        "polarity": "+",
+        "subj": "complement system",
+        "obj": "synapses",
+        "verb": "contributes to",
+        "sentence": "In AD, dysregulation of the complement system contributes to excessive microglial phagocytosis of synapses, with such synaptic loss representing the major correlate to cognitive decline in the course of the disease."
+      }
+    ],
+    "falsification_test": "Perturb the subject (knock-down / over-express / dose) and measure the object in a controlled assay; the claim fails if the effect is absent."
+  },
+  {
+    "id": "H008",
+    "type": "causal",
+    "subject": "mutations",
+    "object": "tauopathy",
+    "statement": "\"mutations\" promotes \"tauopathy\"",
+    "rationale": "1 directional statement(s) across 1 source(s); net polarity +.",
+    "support_docs": 1,
+    "explicit_claims": 1,
+    "polarity": {
+      "raise": 1,
+      "lower": 0,
+      "assoc": 0
+    },
+    "confidence": 0.172,
+    "novelty": 1.0,
+    "research_value": 0.515,
+    "evidence": [
+      {
+        "doc": "pm_30742061",
+        "polarity": "+",
+        "subj": "mutations",
+        "obj": "tauopathy",
+        "verb": "promote",
+        "sentence": "However, large gaps in our knowledge remain regarding how various FTDP-17-linked tau mutations promote tau aggregation and neurodegeneration, and, more generally, how the tauopathy is linked to neurodegeneration."
+      }
+    ],
+    "falsification_test": "Perturb the subject (knock-down / over-express / dose) and measure the object in a controlled assay; the claim fails if the effect is absent."
+  },
+  {
+    "id": "H009",
+    "type": "causal",
+    "subject": "mitochondria",
+    "object": "mutations",
+    "statement": "\"mitochondria\" suppresses \"mutations\"",
+    "rationale": "1 directional statement(s) across 1 source(s); net polarity -.",
+    "support_docs": 1,
+    "explicit_claims": 1,
+    "polarity": {
+      "raise": 0,
+      "lower": 1,
+      "assoc": 0
+    },
+    "confidence": 0.172,
+    "novelty": 1.0,
+    "research_value": 0.515,
+    "evidence": [
+      {
+        "doc": "tau_35063084",
+        "polarity": "-",
+        "subj": "mutations",
+        "obj": "mitochondria",
+        "verb": "impair",
+        "sentence": "We showed that FTD mutations impair bioenergetics and markedly diminished Tau's interaction with mitochondria proteins, which were downregulated in AD brains of multiple cohorts and correlated with disease severity."
+      }
+    ],
+    "falsification_test": "Perturb the subject (knock-down / over-express / dose) and measure the object in a controlled assay; the claim fails if the effect is absent."
+  },
+  {
+    "id": "H010",
+    "type": "causal",
+    "subject": "gene",
+    "object": "lipid",
+    "statement": "\"gene\" promotes \"lipid\"",
+    "rationale": "1 directional statement(s) across 2 source(s); net polarity +.",
+    "support_docs": 2,
+    "explicit_claims": 1,
+    "polarity": {
+      "raise": 1,
+      "lower": 0,
+      "assoc": 0
+    },
+    "confidence": 0.266,
+    "novelty": 0.833,
+    "research_value": 0.512,
+    "evidence": [
+      {
+        "doc": "pm_41224653",
+        "polarity": "+",
+        "subj": "lipid",
+        "obj": "gene",
+        "verb": "modulate",
+        "sentence": "We review emerging APOE-related therapeutic strategies designed to address these mechanisms directly, including structure correctors to restore normal protein folding, agents that enhance lipidation and receptor-mediated lipid transport, approaches that modulate downstream inflammatory responses, an"
+      }
+    ],
+    "falsification_test": "Perturb the subject (knock-down / over-express / dose) and measure the object in a controlled assay; the claim fails if the effect is absent."
+  },
+  {
+    "id": "H011",
+    "type": "causal",
+    "subject": "gene",
+    "object": "tauopathy",
+    "statement": "\"gene\" promotes \"tauopathy\"",
+    "rationale": "1 directional statement(s) across 1 source(s); net polarity +.",
+    "support_docs": 1,
+    "explicit_claims": 1,
+    "polarity": {
+      "raise": 1,
+      "lower": 0,
+      "assoc": 1
+    },
+    "confidence": 0.172,
+    "novelty": 1.0,
+    "research_value": 0.511,
+    "evidence": [
+      {
+        "doc": "pm_30742061",
+        "polarity": "0",
+        "subj": "gene",
+        "obj": "tauopathy",
+        "verb": "linked",
+        "sentence": "Mutations in the MAPT gene that encodes tau can cause frontotemporal dementia with parkinsonism linked to chromosome 17 (FTDP-17), providing the clearest evidence that tauopathy plays a causal role in neurodegeneration."
+      },
+      {
+        "doc": "pm_30742061",
+        "polarity": "+",
+        "subj": "gene",
+        "obj": "tauopathy",
+        "verb": "promote",
+        "sentence": "The hypothesized mechanisms by which mutations in the MAPT gene promote tauopathy are quite varied and may not provide definitive insights into how tauopathy arises in the absence of mutation."
+      }
+    ],
+    "falsification_test": "Perturb the subject (knock-down / over-express / dose) and measure the object in a controlled assay; the claim fails if the effect is absent."
+  },
+  {
+    "id": "H012",
+    "type": "causal",
+    "subject": "cognitive impairment",
+    "object": "fibrils",
+    "statement": "\"cognitive impairment\" promotes \"fibrils\"",
+    "rationale": "1 directional statement(s) across 1 source(s); net polarity +.",
+    "support_docs": 1,
+    "explicit_claims": 1,
+    "polarity": {
+      "raise": 1,
+      "lower": 0,
+      "assoc": 0
+    },
+    "confidence": 0.172,
+    "novelty": 1.0,
+    "research_value": 0.511,
+    "evidence": [
+      {
+        "doc": "pm_35552614",
+        "polarity": "+",
+        "subj": "fibrils",
+        "obj": "cognitive impairment",
+        "verb": "induces",
+        "sentence": "Injection of the tau-modified α-synuclein fibrils into the striatum of mice induces more severe α-synuclein pathology, motor dysfunction and cognitive impairment when compared with the mice injected with pure α-synuclein fibrils."
+      }
+    ],
+    "falsification_test": "Perturb the subject (knock-down / over-express / dose) and measure the object in a controlled assay; the claim fails if the effect is absent."
+  },
+  {
+    "id": "H013",
+    "type": "causal",
+    "subject": "innate immune",
+    "object": "lipid",
+    "statement": "\"innate immune\" suppresses \"lipid\"",
+    "rationale": "1 directional statement(s) across 1 source(s); net polarity -.",
+    "support_docs": 1,
+    "explicit_claims": 1,
+    "polarity": {
+      "raise": 0,
+      "lower": 1,
+      "assoc": 0
+    },
+    "confidence": 0.172,
+    "novelty": 1.0,
+    "research_value": 0.511,
+    "evidence": [
+      {
+        "doc": "pm_37805344",
+        "polarity": "-",
+        "subj": "lipid",
+        "obj": "innate immune",
+        "verb": "impaired",
+        "sentence": "A growing collection of studies in iPSC models, knock-in mice, and human postmortem brain tissue have demonstrated that APOE4 expression in astrocytes and microglia is associated with the accumulation of cytoplasmic lipid droplets, defects in endolysosomal trafficking, impaired mitochondrial metabol"
+      }
+    ],
+    "falsification_test": "Perturb the subject (knock-down / over-express / dose) and measure the object in a controlled assay; the claim fails if the effect is absent."
+  },
+  {
+    "id": "H014",
+    "type": "causal",
+    "subject": "lipid",
+    "object": "vascular",
+    "statement": "\"lipid\" promotes \"vascular\"",
+    "rationale": "1 directional statement(s) across 1 source(s); net polarity +.",
+    "support_docs": 1,
+    "explicit_claims": 1,
+    "polarity": {
+      "raise": 1,
+      "lower": 0,
+      "assoc": 0
+    },
+    "confidence": 0.172,
+    "novelty": 1.0,
+    "research_value": 0.511,
+    "evidence": [
+      {
+        "doc": "pm_41224653",
+        "polarity": "+",
+        "subj": "lipid",
+        "obj": "vascular",
+        "verb": "increase",
+        "sentence": "These changes disrupt lipid homeostasis, increase risk of chronic unresolved neuroinflammation and vascular inflammation, and cause breakdown of the blood-brain barrier (BBB), thus increasing neuronal vulnerability to disease pathology and elevating risk for Alzheimer's disease (AD)."
+      }
+    ],
+    "falsification_test": "Perturb the subject (knock-down / over-express / dose) and measure the object in a controlled assay; the claim fails if the effect is absent."
+  }
+]

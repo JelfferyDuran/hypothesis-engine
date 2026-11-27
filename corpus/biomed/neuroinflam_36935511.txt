@@ -1,0 +1,44 @@
+# PMID 36935511 [neuroinflam]
+
+1. J Neuroinflammation. 2023 Mar 19;20(1):76. doi: 10.1186/s12974-023-02753-6.
+
+Exercise suppresses neuroinflammation for alleviating Alzheimer's disease.
+
+Wang M(#)(1), Zhang H(#)(1), Liang J(1), Huang J(1), Chen N(2).
+
+Author information:
+(1)Tianjiu Research and Development Center for Exercise Nutrition and Foods, 
+Hubei Key Laboratory of Exercise Training and Monitoring, College of Sports 
+Medicine, Wuhan Sports University, Wuhan, 430079, China.
+(2)Tianjiu Research and Development Center for Exercise Nutrition and Foods, 
+Hubei Key Laboratory of Exercise Training and Monitoring, College of Sports 
+Medicine, Wuhan Sports University, Wuhan, 430079, China. nchen510@gmail.com.
+(#)Contributed equally
+
+Alzheimer's disease (AD) is a chronic neurodegenerative disease, with the 
+characteristics of neurofibrillary tangle (NFT) and senile plaque (SP) 
+formation. Although great progresses have been made in clinical trials based on 
+relevant hypotheses, these studies are also accompanied by the emergence of 
+toxic and side effects, and it is an urgent task to explore the underlying 
+mechanisms for the benefits to prevent and treat AD. Herein, based on animal 
+experiments and a few clinical trials, neuroinflammation in AD is characterized 
+by long-term activation of pro-inflammatory microglia and the NOD-, LRR- and 
+pyrin domain-containing protein 3 (NLRP3) inflammasomes. Damaged signals from 
+the periphery and within the brain continuously activate microglia, thus 
+resulting in a constant source of inflammatory responses. The long-term chronic 
+inflammatory response also exacerbates endoplasmic reticulum oxidative stress in 
+microglia, which triggers microglia-dependent immune responses, ultimately 
+leading to the occurrence and deterioration of AD. In this review, we 
+systematically summarized and sorted out that exercise ameliorates AD by 
+directly and indirectly regulating immune response of the central nervous system 
+and promoting hippocampal neurogenesis to provide a new direction for exploring 
+the neuroinflammation activity in AD.
+
+© 2023. The Author(s).
+
+DOI: 10.1186/s12974-023-02753-6
+PMCID: PMC10026496
+PMID: 36935511 [Indexed for MEDLINE]
+
+Conflict of interest statement: All authors have declared no conflict of 
+interest for this manuscript.

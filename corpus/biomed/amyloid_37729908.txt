@@ -1,0 +1,36 @@
+# PMID 37729908 [amyloid]
+
+1. Cell. 2023 Sep 28;186(20):4260-4270. doi: 10.1016/j.cell.2023.08.021. Epub
+2023  Sep 19.
+
+Alzheimer's disease: From immunotherapy to immunoprevention.
+
+Jucker M(1), Walker LC(2).
+
+Author information:
+(1)Department of Cellular Neurology, Hertie Institute for Clinical Brain 
+Research, University of Tübingen, Tübingen, Germany; German Center for 
+Neurodegenerative Diseases (DZNE), 72076 Tübingen, Germany. Electronic address: 
+mathias.jucker@uni-tuebingen.de.
+(2)Department of Neurology and Emory National Primate Research Center, Emory 
+University, Atlanta, GA 30322, USA. Electronic address: lary.walker@emory.edu.
+
+Recent Aβ-immunotherapy trials have yielded the first clear evidence that 
+removing aggregated Aβ from the brains of symptomatic patients can slow the 
+progression of Alzheimer's disease. The clinical benefit achieved in these 
+trials has been modest, however, highlighting the need for both a deeper 
+understanding of disease mechanisms and the importance of intervening early in 
+the pathogenic cascade. An immunoprevention strategy for Alzheimer's disease is 
+required that will integrate the findings from clinical trials with mechanistic 
+insights from preclinical disease models to select promising antibodies, 
+optimize the timing of intervention, identify early biomarkers, and mitigate 
+potential side effects.
+
+Copyright © 2023 Elsevier Inc. All rights reserved.
+
+DOI: 10.1016/j.cell.2023.08.021
+PMCID: PMC10578497
+PMID: 37729908 [Indexed for MEDLINE]
+
+Conflict of interest statement: Declaration of interests The authors declare no 
+competing interests.

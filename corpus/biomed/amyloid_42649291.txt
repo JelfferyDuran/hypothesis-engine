@@ -1,0 +1,61 @@
+# PMID 42649291 [amyloid]
+
+1. Nature. 2026 Oct;658(8136):725-735. doi: 10.1038/s41586-026-10964-z. Epub 2026
+ Aug 26.
+
+Aberrant excitatory neuronal ERBB4 promotes Alzheimer's disease pathology.
+
+Lee SY(1)(2), Park E(#)(1)(2), Lee HE(#)(3), Kim S(2)(4), Yeo Y(2)(4), Park 
+J(1)(2), Choi YJ(1)(2), Lee K(2), Yoon KJ(2), Park S(5), Kim E(2)(4), Kim JI(3), 
+Chung WS(6)(7).
+
+Author information:
+(1)Center for Vascular Research, Institute for Basic Science (IBS), Daejeon, 
+Republic of Korea.
+(2)Department of Biological Sciences, Korea Advanced Institute of Science and 
+Technology (KAIST), Daejeon, Republic of Korea.
+(3)Department of Biological Sciences, Ulsan National Institute of Science and 
+Technology (UNIST), Ulsan, Republic of Korea.
+(4)Center for Synaptic Brain Dysfunctions, Institute for Basic Science (IBS), 
+Daejeon, Republic of Korea.
+(5)Illimis Therapeutics, Seoul, Republic of Korea.
+(6)Center for Vascular Research, Institute for Basic Science (IBS), Daejeon, 
+Republic of Korea. wonsuk.chung@kaist.ac.kr.
+(7)Department of Biological Sciences, Korea Advanced Institute of Science and 
+Technology (KAIST), Daejeon, Republic of Korea. wonsuk.chung@kaist.ac.kr.
+(#)Contributed equally
+
+Neuroinflammation and synapse loss are associated with cognitive decline in 
+Alzheimer's disease (AD). Although microglial hyperphagocytic activity has been 
+implicated in synapse loss1-4, the mechanisms underlying these pathologies 
+remain obscure. Here we demonstrate that, during AD progression in mice, 
+astrocytes and microglia increase phagocytic elimination of excitatory synapses 
+while reducing elimination of inhibitory synapses, suggesting that 
+neuroinflammation alone may be dispensable for early AD synapse loss. Instead, 
+single-nucleus RNA-sequencing analysis identified the emergence of 
+early-responsive excitatory neurons (EREN), characterized by expression of 
+ectopic Erb-B2 receptor tyrosine kinase 4 (Erbb4), as one of the earliest major 
+alterations in AD mouse models. Selective Erbb4 deletion in AD excitatory 
+neurons abrogated abnormal neuronal network activities and synapse loss, as well 
+as reactive gliosis, amyloid plaque deposition and cognitive deficits. 
+Conversely, Erbb4 overexpression in wild-type excitatory neurons recapitulated 
+these core AD-like phenotypes without amyloid plaques. Mechanistically, these 
+effects required mammalian target of rapamycin (mTOR) signalling downstream of 
+ERBB4. Subsequent transcriptomic analyses showed that excitatory neuronal Erbb4 
+is both necessary and sufficient to induce EREN and reactive gliosis. Directed 
+mediation analysis of human AD transcriptomic data further support a model in 
+which excitatory neuronal ERBB4 contributes to a pathogenic cascade that links 
+amyloid pathology to tau propagation and cognitive decline. These findings 
+identify aberrant Erbb4 expression in excitatory neurons as an early driver of 
+AD pathophysiology and a potential therapeutic target across neurodegenerative 
+diseases.
+
+© 2026. The Author(s).
+
+DOI: 10.1038/s41586-026-10964-z
+PMCID: PMC13668712
+PMID: 42649291 [Indexed for MEDLINE]
+
+Conflict of interest statement: Competing interests: S.Y.L. and W.-S.C. have 
+filed a patent application based on this work. The other authors declare no 
+competing interests.

@@ -1,0 +1,54 @@
+# PMID 39865265 [amyloid]
+
+1. Transl Neurodegener. 2025 Jan 27;14(1):6. doi: 10.1186/s40035-025-00465-w.
+
+Second-generation anti-amyloid monoclonal antibodies for Alzheimer's disease: 
+current landscape and future perspectives.
+
+Kim BH(#)(1), Kim S(#)(1)(2), Nam Y(#)(1), Park YH(#)(1), Shin SM(#)(1), Moon 
+M(3)(4).
+
+Author information:
+(1)Department of Biochemistry, College of Medicine, Konyang University, 158, 
+Gwanjeodong-Ro Seo-Gu, Daejeon, 35365, Republic of Korea.
+(2)Research Institute for Dementia Science, Konyang University, 158, 
+Gwanjeodong-Ro Seo-Gu, Daejeon, 35365, Republic of Korea.
+(3)Department of Biochemistry, College of Medicine, Konyang University, 158, 
+Gwanjeodong-Ro Seo-Gu, Daejeon, 35365, Republic of Korea. 
+hominmoon@konyang.ac.kr.
+(4)Research Institute for Dementia Science, Konyang University, 158, 
+Gwanjeodong-Ro Seo-Gu, Daejeon, 35365, Republic of Korea. 
+hominmoon@konyang.ac.kr.
+(#)Contributed equally
+
+Alzheimer's disease (AD) is the most common type of dementia. Monoclonal 
+antibodies (MABs) serve as a promising therapeutic approach for AD by 
+selectively targeting key pathogenic factors, such as amyloid-β (Aβ) peptide, 
+tau protein, and neuroinflammation. Specifically, based on their efficacy in 
+removing Aβ plaques from the brains of patients with AD, the U.S. Food and Drug 
+Administration has approved three anti-amyloid MABs, aducanumab (Aduhelm®), 
+lecanemab (Leqembi®), and donanemab (Kisunla™). Notably, lecanemab received 
+traditional approval after demonstrating clinical benefit, supporting the Aβ 
+cascade hypothesis. These MABs targeting Aβ are categorized based on their 
+affinity to diverse conformational features of Aβ, including monomer, fibril, 
+protofibril, and plaque forms of Aβ as well as pyroglutamate Aβ. 
+First-generation MABs targeting the non-toxic monomeric Aβ, such as solanezumab, 
+bapineuzumab, and crenezumab, failed to demonstrate clinical benefit for AD in 
+clinical trials. In contrast, second-generation MABs, including aducanumab, 
+lecanemab, donanemab, and gantenerumab directed against pathogenic Aβ species 
+and aggregates have shown that reducing Aβ deposition can be an effective 
+strategy to slow cognitive impairment in AD. In this review, we provide a 
+comprehensive overview of the current status, mechanisms, outcomes, and 
+limitations of second-generation MABs for the clinical treatment of AD. 
+Moreover, we discuss the perspectives and future directions of anti-amyloid MABs 
+in the treatment of AD.
+
+© 2025. The Author(s).
+
+DOI: 10.1186/s40035-025-00465-w
+PMCID: PMC11771116
+PMID: 39865265 [Indexed for MEDLINE]
+
+Conflict of interest statement: Declarations. Ethics approval and consent to 
+participate: Not applicable. Consent for publication: Not Applicable. Competing 
+interests: Authors declare no competing interests.

@@ -1,0 +1,69 @@
+# PMID 37774678 [neuroinflam]
+
+1. Cell. 2023 Sep 28;186(20):4386-4403.e29. doi: 10.1016/j.cell.2023.08.037.
+
+Human microglial state dynamics in Alzheimer's disease progression.
+
+Sun N(1), Victor MB(2), Park YP(3), Xiong X(1), Scannail AN(2), Leary N(2), 
+Prosper S(2), Viswanathan S(2), Luna X(2), Boix CA(1), James BT(1), Tanigawa 
+Y(1), Galani K(1), Mathys H(4), Jiang X(2), Ng AP(2), Bennett DA(5), Tsai LH(6), 
+Kellis M(7).
+
+Author information:
+(1)MIT Computer Science and Artificial Intelligence Laboratory, Cambridge, MA, 
+USA; Broad Institute of MIT and Harvard, Cambridge, MA, USA.
+(2)Picower Institute for Learning and Memory, Massachusetts Institute of 
+Technology, Cambridge, MA, USA; Department of Brain and Cognitive Sciences, 
+Massachusetts Institute of Technology, Cambridge, MA, USA.
+(3)MIT Computer Science and Artificial Intelligence Laboratory, Cambridge, MA, 
+USA; Broad Institute of MIT and Harvard, Cambridge, MA, USA; Department of 
+Pathology and Laboratory Medicine, Department of Statistics, University of 
+British Columbia, Vancouver, BC, Canada; Department of Molecular Oncology, BC 
+Cancer, Vancouver, BC, Canada.
+(4)Picower Institute for Learning and Memory, Massachusetts Institute of 
+Technology, Cambridge, MA, USA; Department of Brain and Cognitive Sciences, 
+Massachusetts Institute of Technology, Cambridge, MA, USA; Department of 
+Neurobiology, University of Pittsburgh School of Medicine, Pittsburgh, PA 15261, 
+USA.
+(5)Rush Alzheimer's Disease Center, Rush University Medical Center, Chicago, IL, 
+USA.
+(6)Broad Institute of MIT and Harvard, Cambridge, MA, USA; Picower Institute for 
+Learning and Memory, Massachusetts Institute of Technology, Cambridge, MA, USA; 
+Department of Brain and Cognitive Sciences, Massachusetts Institute of 
+Technology, Cambridge, MA, USA. Electronic address: lhtsai@mit.edu.
+(7)MIT Computer Science and Artificial Intelligence Laboratory, Cambridge, MA, 
+USA; Broad Institute of MIT and Harvard, Cambridge, MA, USA. Electronic address: 
+manoli@mit.edu.
+
+Comment in
+    Cell. 2023 Sep 28;186(20):4257-4259. doi: 10.1016/j.cell.2023.09.001.
+
+Altered microglial states affect neuroinflammation, neurodegeneration, and 
+disease but remain poorly understood. Here, we report 194,000 single-nucleus 
+microglial transcriptomes and epigenomes across 443 human subjects and diverse 
+Alzheimer's disease (AD) pathological phenotypes. We annotate 12 microglial 
+transcriptional states, including AD-dysregulated homeostatic, inflammatory, and 
+lipid-processing states. We identify 1,542 AD-differentially-expressed genes, 
+including both microglia-state-specific and disease-stage-specific alterations. 
+By integrating epigenomic, transcriptomic, and motif information, we infer 
+upstream regulators of microglial cell states, gene-regulatory networks, 
+enhancer-gene links, and transcription-factor-driven microglial state 
+transitions. We demonstrate that ectopic expression of our predicted 
+homeostatic-state activators induces homeostatic features in human iPSC-derived 
+microglia-like cells, while inhibiting activators of inflammation can block 
+inflammatory progression. Lastly, we pinpoint the expression of AD-risk genes in 
+microglial states and differential expression of AD-risk genes and their 
+regulators during AD progression. Overall, we provide insights underlying 
+microglial states, including state-specific and AD-stage-specific microglial 
+alterations at unprecedented resolution.
+
+Copyright © 2023 The Authors. Published by Elsevier Inc. All rights reserved.
+
+DOI: 10.1016/j.cell.2023.08.037
+PMCID: PMC10644954
+PMID: 37774678 [Indexed for MEDLINE]
+
+Conflict of interest statement: Declaration of interests L.-H.T. is a member of 
+the Scientific Advisory Board of Cognito Therapeutics, 4M Therapeutics, Cell 
+Signaling Technology, and Souvien Therapeutics, which has no association to this 
+study.

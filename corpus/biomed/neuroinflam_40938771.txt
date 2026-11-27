@@ -1,0 +1,42 @@
+# PMID 40938771 [neuroinflam]
+
+1. J Alzheimers Dis. 2025 Nov;108(1):19-41. doi: 10.1177/13872877251374353. Epub 
+2025 Sep 12.
+
+Neuroinflammation and Alzheimer's disease: Unravelling the molecular mechanisms.
+
+Kakkar A(1), Singh H(1), Singh BK(2), Kumar A(1), Mishra AK(1), Chopra H(3).
+
+Author information:
+(1)Faculty of Pharmacy, IFTM University, Moradabad, India.
+(2)Moradabad Educational Trust Group of Institutions Faculty of Pharmacy, 
+Moradabad, Uttar Pradesh, India.
+(3)Department of Biosciences, Saveetha School of Engineering, Saveetha Institute 
+of Medical and Technical Sciences, Chennai, Tamil Nadu, India.
+
+Alzheimer's disease (AD), the most prevalent form of dementia, is pathologically 
+defined by amyloid-β (Aβ) plaques, neurofibrillary tangles, synaptic loss, and 
+progressive neuronal degeneration. Increasing evidence highlights 
+neuroinflammation as a central and modifiable factor in AD pathogenesis. This 
+review critically explores the roles of microglia and astrocytes in mediating 
+neuroinflammatory cascades, emphasizing their dual protective and detrimental 
+functions. Microglial activation and astrocytic polarization into A1 
+(neurotoxic) and A2 (neuroprotective) subtypes are discussed alongside their 
+contributions to Aβ clearance, tau pathology propagation, and synaptic 
+dysfunction. The disruption of the blood-brain barrier, activation of 
+inflammasome pathways such as NLRP3, and release of cytokines and chemokines 
+exacerbate chronic inflammation and neurodegeneration. Advances in single-cell 
+transcriptomics and lipidomics have revealed glial heterogeneity and novel 
+molecular targets, including disease-associated microglia. Genetic risk factors 
+like apolipoprotein E (APOE) and TREM2 variants further modulate inflammatory 
+responses. Emerging therapeutic strategies, including non-steroidal 
+anti-inflammatory drugs, monoclonal antibodies, and targeted immunomodulators, 
+hold promise for modifying disease progression. Overall, precise targeting of 
+neuroinflammatory pathways offers a compelling avenue for future AD therapies.
+
+DOI: 10.1177/13872877251374353
+PMID: 40938771 [Indexed for MEDLINE]
+
+Conflict of interest statement: Declaration of conflicting interestsThe authors 
+declared no potential conflicts of interest with respect to the research, 
+authorship, and/or publication of this article.

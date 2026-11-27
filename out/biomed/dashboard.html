@@ -1,0 +1,456 @@
+<!doctype html><html><head><meta charset="utf-8">
+<title>Hypothesis Engine — biomed</title><style>
+body{background:#0d1117;color:#c9d1d9;font:14px/1.5 -apple-system,Segoe UI,Roboto,sans-serif;margin:0;padding:24px}
+h1{font-size:20px;margin:0 0 4px}h1 span{color:#58a6ff}
+.sub{color:#8b949e;margin-bottom:18px}
+.panel{background:#010409;border:1px solid #21262d;border-radius:10px;padding:10px;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{background:#0d1117;border:1px solid #21262d;border-radius:10px;padding:14px;margin-bottom:12px}
+.chead{display:flex;align-items:center;gap:8px;margin-bottom:6px;flex-wrap:wrap}
+.id{color:#58a6ff;font-weight:700}
+.badge{color:#0d1117;font-weight:700;padding:1px 8px;border-radius:10px;font-size:11px;text-transform:uppercase}
+.conf{color:#8b949e;font-size:12px;margin-left:auto}
+.stmt{font-size:16px;font-weight:600;color:#e6edf3;margin:4px 0}
+.rat{color:#8b949e;margin-bottom:8px}
+.ev{background:#010409;border-left:3px solid #30363d;padding:6px 8px;margin:4px 0;border-radius:4px;color:#adbac7;font-size:13px}
+.tag{font-size:10px;font-weight:700;padding:0 5px;border-radius:4px;margin-right:6px;color:#0d1117}
+.tag.+{background:#e0533d}.tag.-{background:#3d9be0}.tag.0{background:#8a8f98}
+.src{color:#58a6ff;margin-right:6px;font-size:12px}
+.test{margin-top:8px;color:#7ee787;font-size:12px}
+.muted{color:#484f58;font-style:italic}
+.legend{display:flex;gap:14px;flex-wrap:wrap;color:#8b949e;font-size:12px;margin-top:6px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px}
+</style></head><body>
+<h1>Hypothesis Engine <span>/biomed</span></h1>
+<div class="sub">73 documents → 14 ranked, falsifiable hypotheses (ROSA2018-style pipeline: retrieve → extract → hypothesize → score).</div>
+<div class="panel"><div class="legend">
+<span><span class="dot" style="background:#e0533d"></span>raises</span>
+<span><span class="dot" style="background:#3d9be0"></span>lowers</span>
+<span><span class="dot" style="background:#d9a521"></span>contested</span>
+<span><span class="dot" style="background:#8a8f98"></span>association</span>
+<span>node size = source coverage; edge thickness = support</span></div>
+<svg viewBox="0 0 940 560" xmlns="http://www.w3.org/2000/svg">
+<line x1="483.4" y1="74.9" x2="489.5" y2="77.6" stroke="#8a8f98" stroke-width="5.4" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="486.5" y2="84.1" stroke="#8a8f98" stroke-width="2.6" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="485.9" y2="82.4" stroke="#8a8f98" stroke-width="2.6" stroke-opacity="0.45"/>
+<line x1="489.5" y1="77.6" x2="486.5" y2="84.1" stroke="#8a8f98" stroke-width="2.6" stroke-opacity="0.45"/>
+<line x1="489.5" y1="77.6" x2="485.9" y2="82.4" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="486.5" y1="84.1" x2="485.9" y2="82.4" stroke="#8a8f98" stroke-width="3.4" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="482.7" y2="90.0" stroke="#8a8f98" stroke-width="2.6" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="484.8" y2="66.5" stroke="#8a8f98" stroke-width="2.6" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="487.7" y2="64.2" stroke="#8a8f98" stroke-width="3.4" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="477.7" y2="72.4" stroke="#8a8f98" stroke-width="3.0" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="490.1" y2="70.8" stroke="#8a8f98" stroke-width="3.4" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="481.1" y2="66.2" stroke="#8a8f98" stroke-width="3.8" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="478.0" y2="66.7" stroke="#8a8f98" stroke-width="3.4" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="494.4" y2="70.0" stroke="#8a8f98" stroke-width="2.6" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="480.8" y2="68.8" stroke="#8a8f98" stroke-width="5.0" stroke-opacity="0.45"/>
+<line x1="484.8" y1="66.5" x2="478.0" y2="66.7" stroke="#8a8f98" stroke-width="1.4" stroke-opacity="0.45"/>
+<line x1="487.7" y1="64.2" x2="490.1" y2="70.8" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="487.7" y1="64.2" x2="481.1" y2="66.2" stroke="#8a8f98" stroke-width="3.0" stroke-opacity="0.45"/>
+<line x1="477.7" y1="72.4" x2="481.1" y2="66.2" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="477.7" y1="72.4" x2="478.0" y2="66.7" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="477.7" y1="72.4" x2="480.8" y2="68.8" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="490.1" y1="70.8" x2="494.4" y2="70.0" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="490.1" y1="70.8" x2="480.8" y2="68.8" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="481.1" y1="66.2" x2="478.0" y2="66.7" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="481.1" y1="66.2" x2="480.8" y2="68.8" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="478.0" y1="66.7" x2="480.8" y2="68.8" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="478.3" y2="76.8" stroke="#8a8f98" stroke-width="3.8" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="477.4" y2="84.5" stroke="#8a8f98" stroke-width="2.6" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="485.1" y2="85.7" stroke="#8a8f98" stroke-width="3.8" stroke-opacity="0.45"/>
+<line x1="482.7" y1="90.0" x2="485.1" y2="85.7" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="478.3" y1="76.8" x2="489.5" y2="77.6" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="489.5" y1="77.6" x2="485.1" y2="85.7" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="477.4" y1="84.5" x2="485.1" y2="85.7" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="481.0" y2="77.9" stroke="#8a8f98" stroke-width="3.8" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="486.8" y2="78.1" stroke="#e0533d" stroke-width="4.6" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="487.0" y2="71.6" stroke="#8a8f98" stroke-width="2.6" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="481.3" y2="75.2" stroke="#8a8f98" stroke-width="2.6" stroke-opacity="0.45"/>
+<line x1="481.0" y1="77.9" x2="486.8" y2="78.1" stroke="#8a8f98" stroke-width="3.0" stroke-opacity="0.45"/>
+<line x1="481.0" y1="77.9" x2="487.0" y2="71.6" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="481.0" y1="77.9" x2="481.3" y2="75.2" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="486.8" y1="78.1" x2="487.0" y2="71.6" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="492.8" y2="68.8" stroke="#8a8f98" stroke-width="3.0" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="477.0" y2="78.6" stroke="#8a8f98" stroke-width="3.8" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="492.7" y2="63.2" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="473.4" y2="76.1" stroke="#8a8f98" stroke-width="3.8" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="474.6" y2="67.7" stroke="#e0533d" stroke-width="3.4" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="475.6" y2="70.1" stroke="#8a8f98" stroke-width="3.0" stroke-opacity="0.45"/>
+<line x1="477.0" y1="78.6" x2="478.3" y2="76.8" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="477.0" y1="78.6" x2="473.4" y2="76.1" stroke="#8a8f98" stroke-width="3.8" stroke-opacity="0.45"/>
+<line x1="477.0" y1="78.6" x2="475.6" y2="70.1" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="478.3" y1="76.8" x2="473.4" y2="76.1" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="478.3" y1="76.8" x2="474.6" y2="67.7" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="473.4" y1="76.1" x2="475.6" y2="70.1" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="478.0" y1="66.7" x2="475.6" y2="70.1" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="487.9" y2="81.0" stroke="#8a8f98" stroke-width="2.6" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="493.6" y2="78.1" stroke="#8a8f98" stroke-width="2.6" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="493.2" y2="80.7" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="487.9" y1="81.0" x2="489.5" y2="77.6" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="487.9" y1="81.0" x2="493.6" y2="78.1" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="487.9" y1="81.0" x2="493.2" y2="80.7" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="487.9" y1="81.0" x2="485.1" y2="85.7" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="492.8" y1="68.8" x2="489.5" y2="77.6" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="489.5" y1="77.6" x2="493.6" y2="78.1" stroke="#8a8f98" stroke-width="2.6" stroke-opacity="0.45"/>
+<line x1="489.5" y1="77.6" x2="493.2" y2="80.7" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="493.6" y1="78.1" x2="493.2" y2="80.7" stroke="#3d9be0" stroke-width="3.0" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="483.4" y2="84.6" stroke="#e0533d" stroke-width="3.0" stroke-opacity="0.45"/>
+<line x1="478.3" y1="76.8" x2="483.4" y2="84.6" stroke="#e0533d" stroke-width="1.4" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="491.4" y2="84.8" stroke="#8a8f98" stroke-width="3.4" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="492.1" y2="83.8" stroke="#8a8f98" stroke-width="3.4" stroke-opacity="0.45"/>
+<line x1="484.8" y1="66.5" x2="489.5" y2="77.6" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="491.4" y1="84.8" x2="492.1" y2="83.8" stroke="#8a8f98" stroke-width="5.4" stroke-opacity="0.45"/>
+<line x1="491.4" y1="84.8" x2="489.5" y2="77.6" stroke="#8a8f98" stroke-width="3.4" stroke-opacity="0.45"/>
+<line x1="491.4" y1="84.8" x2="486.5" y2="84.1" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="491.4" y1="84.8" x2="485.9" y2="82.4" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="492.1" y1="83.8" x2="489.5" y2="77.6" stroke="#d9a521" stroke-width="3.4" stroke-opacity="0.45"/>
+<line x1="492.1" y1="83.8" x2="486.5" y2="84.1" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="492.1" y1="83.8" x2="485.9" y2="82.4" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="476.9" y2="74.2" stroke="#e0533d" stroke-width="4.2" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="491.1" y2="89.4" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="470.9" y2="70.6" stroke="#8a8f98" stroke-width="2.6" stroke-opacity="0.45"/>
+<line x1="476.9" y1="74.2" x2="470.9" y2="70.6" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="476.9" y1="74.2" x2="478.0" y2="66.7" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="476.9" y1="74.2" x2="477.4" y2="84.5" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="474.1" y2="87.7" stroke="#3d9be0" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="491.4" y1="84.8" x2="486.8" y2="78.1" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="490.1" y1="70.8" x2="486.8" y2="78.1" stroke="#e0533d" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="490.1" y1="70.8" x2="487.0" y2="71.6" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="492.1" y1="83.8" x2="486.8" y2="78.1" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="473.6" y2="73.3" stroke="#8a8f98" stroke-width="3.4" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="475.5" y2="80.1" stroke="#8a8f98" stroke-width="3.0" stroke-opacity="0.45"/>
+<line x1="478.3" y1="76.8" x2="473.6" y2="73.3" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="478.3" y1="76.8" x2="475.5" y2="80.1" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="473.6" y1="73.3" x2="475.5" y2="80.1" stroke="#e0533d" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="473.6" y1="73.3" x2="470.9" y2="70.6" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="476.3" y1="61.0" x2="483.4" y2="74.9" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="476.3" y1="61.0" x2="479.9" y2="61.3" stroke="#3d9be0" stroke-width="1.4" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="479.9" y2="61.3" stroke="#e0533d" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="484.8" y1="66.5" x2="479.9" y2="61.3" stroke="#d9a521" stroke-width="1.4" stroke-opacity="0.45"/>
+<line x1="491.4" y1="84.8" x2="497.6" y2="81.8" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="491.4" y1="84.8" x2="495.2" y2="79.7" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="491.4" y1="84.8" x2="493.6" y2="78.1" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="491.4" y1="84.8" x2="493.2" y2="80.7" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="497.6" y1="81.8" x2="495.2" y2="79.7" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="497.6" y1="81.8" x2="492.1" y2="83.8" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="497.6" y1="81.8" x2="489.5" y2="77.6" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="497.6" y1="81.8" x2="495.2" y2="75.7" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="497.6" y1="81.8" x2="493.6" y2="78.1" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="497.6" y1="81.8" x2="493.2" y2="80.7" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="497.6" y1="81.8" x2="499.9" y2="78.2" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="495.2" y1="79.7" x2="492.1" y2="83.8" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="495.2" y1="79.7" x2="489.5" y2="77.6" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="495.2" y1="79.7" x2="495.2" y2="75.7" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="495.2" y1="79.7" x2="493.6" y2="78.1" stroke="#8a8f98" stroke-width="2.6" stroke-opacity="0.45"/>
+<line x1="495.2" y1="79.7" x2="493.2" y2="80.7" stroke="#e0533d" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="495.2" y1="79.7" x2="499.9" y2="78.2" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="492.1" y1="83.8" x2="493.6" y2="78.1" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="492.1" y1="83.8" x2="493.2" y2="80.7" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="489.5" y1="77.6" x2="495.2" y2="75.7" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="489.5" y1="77.6" x2="499.9" y2="78.2" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="495.2" y1="75.7" x2="493.6" y2="78.1" stroke="#8a8f98" stroke-width="2.6" stroke-opacity="0.45"/>
+<line x1="495.2" y1="75.7" x2="493.2" y2="80.7" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="495.2" y1="75.7" x2="499.9" y2="78.2" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="493.6" y1="78.1" x2="499.9" y2="78.2" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="477.0" y1="78.6" x2="471.1" y2="79.3" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="477.0" y1="78.6" x2="487.9" y2="81.0" stroke="#e0533d" stroke-width="1.4" stroke-opacity="0.45"/>
+<line x1="477.0" y1="78.6" x2="475.5" y2="80.1" stroke="#8a8f98" stroke-width="2.6" stroke-opacity="0.45"/>
+<line x1="471.1" y1="79.3" x2="475.5" y2="80.1" stroke="#e0533d" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="481.2" y2="72.4" stroke="#8a8f98" stroke-width="2.6" stroke-opacity="0.45"/>
+<line x1="489.5" y1="77.6" x2="481.2" y2="72.4" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="475.6" y1="70.1" x2="481.2" y2="72.4" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="484.2" y2="79.7" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="489.2" y2="60.3" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="473.6" y1="73.3" x2="481.2" y2="72.4" stroke="#e0533d" stroke-width="1.4" stroke-opacity="0.45"/>
+<line x1="484.2" y1="79.7" x2="481.2" y2="72.4" stroke="#e0533d" stroke-width="1.4" stroke-opacity="0.45"/>
+<line x1="476.9" y1="74.2" x2="473.6" y2="73.3" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="482.7" y1="90.0" x2="483.4" y2="84.6" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="497.2" y1="91.2" x2="491.1" y2="89.4" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="473.9" y2="78.0" stroke="#8a8f98" stroke-width="3.4" stroke-opacity="0.45"/>
+<line x1="477.0" y1="78.6" x2="473.9" y2="78.0" stroke="#8a8f98" stroke-width="3.4" stroke-opacity="0.45"/>
+<line x1="473.9" y1="78.0" x2="473.4" y2="76.1" stroke="#8a8f98" stroke-width="3.4" stroke-opacity="0.45"/>
+<line x1="473.9" y1="78.0" x2="475.5" y2="80.1" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="473.4" y1="76.1" x2="475.5" y2="80.1" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="474.6" y1="84.2" x2="481.0" y2="77.9" stroke="#e0533d" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="481.1" y1="66.2" x2="481.0" y2="77.9" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="479.7" y1="83.5" x2="481.0" y2="77.9" stroke="#e0533d" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="479.7" y1="83.5" x2="486.5" y2="84.1" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="479.7" y1="83.5" x2="485.9" y2="82.4" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="479.7" y1="83.5" x2="481.6" y2="85.4" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="481.0" y1="77.9" x2="486.5" y2="84.1" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="481.0" y1="77.9" x2="485.9" y2="82.4" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="481.0" y1="77.9" x2="481.6" y2="85.4" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="484.2" y1="79.7" x2="486.5" y2="84.1" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="484.2" y1="79.7" x2="485.9" y2="82.4" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="484.2" y1="79.7" x2="481.6" y2="85.4" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="486.5" y1="84.1" x2="481.6" y2="85.4" stroke="#8a8f98" stroke-width="2.6" stroke-opacity="0.45"/>
+<line x1="485.9" y1="82.4" x2="481.6" y2="85.4" stroke="#8a8f98" stroke-width="2.6" stroke-opacity="0.45"/>
+<line x1="477.7" y1="72.4" x2="479.7" y2="83.5" stroke="#e0533d" stroke-width="1.4" stroke-opacity="0.45"/>
+<line x1="477.7" y1="72.4" x2="481.0" y2="77.9" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="488.6" y2="74.1" stroke="#e0533d" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="477.0" y1="78.6" x2="481.0" y2="77.9" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="473.9" y1="78.0" x2="477.7" y2="72.4" stroke="#8a8f98" stroke-width="1.4" stroke-opacity="0.45"/>
+<line x1="473.9" y1="78.0" x2="481.0" y2="77.9" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="473.4" y1="76.1" x2="481.0" y2="77.9" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="488.6" y1="74.1" x2="481.0" y2="77.9" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="489.5" y1="77.6" x2="486.8" y2="78.1" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="476.9" y1="74.2" x2="486.8" y2="78.1" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="476.9" y1="74.2" x2="480.8" y2="68.8" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="474.6" y1="67.7" x2="480.8" y2="68.8" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="483.4" y1="84.6" x2="485.1" y2="85.7" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="495.2" y2="75.7" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="490.1" y1="70.8" x2="495.2" y2="75.7" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="490.1" y1="70.8" x2="493.6" y2="78.1" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="484.4" y2="60.7" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="482.1" y2="60.0" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="481.1" y1="66.2" x2="484.4" y2="60.7" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="481.1" y1="66.2" x2="482.1" y2="60.0" stroke="#e0533d" stroke-width="1.4" stroke-opacity="0.45"/>
+<line x1="484.4" y1="60.7" x2="482.1" y2="60.0" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="471.1" y2="79.3" stroke="#8a8f98" stroke-width="2.2" stroke-opacity="0.45"/>
+<line x1="473.9" y1="78.0" x2="471.1" y2="79.3" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="471.1" y1="79.3" x2="473.4" y2="76.1" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="481.6" y2="85.4" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="488.6" y1="74.1" x2="494.4" y2="70.0" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="488.6" y1="74.1" x2="486.8" y2="78.1" stroke="#3d9be0" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="486.8" y1="78.1" x2="485.9" y2="82.4" stroke="#8a8f98" stroke-width="1.4" stroke-opacity="0.45"/>
+<line x1="491.4" y1="84.8" x2="497.2" y2="91.2" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="491.4" y1="84.8" x2="496.8" y2="93.5" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="497.2" y1="91.2" x2="496.8" y2="93.5" stroke="#d9a521" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="497.2" y1="91.2" x2="492.1" y2="83.8" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="496.8" y1="93.5" x2="492.1" y2="83.8" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="489.5" y1="77.6" x2="481.3" y2="75.2" stroke="#8a8f98" stroke-width="1.4" stroke-opacity="0.45"/>
+<line x1="491.4" y1="84.8" x2="483.4" y2="84.6" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="483.4" y1="84.6" x2="475.5" y2="80.1" stroke="#3d9be0" stroke-width="1.4" stroke-opacity="0.45"/>
+<line x1="483.4" y1="84.6" x2="492.1" y2="83.8" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="495.2" y2="79.7" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="480.8" y1="68.8" x2="481.3" y2="75.2" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="483.4" y1="74.9" x2="474.6" y2="84.2" stroke="#e0533d" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="474.6" y1="84.2" x2="474.1" y2="87.7" stroke="#3d9be0" stroke-width="1.4" stroke-opacity="0.45"/>
+<line x1="474.6" y1="84.2" x2="477.4" y2="84.5" stroke="#3d9be0" stroke-width="1.4" stroke-opacity="0.45"/>
+<line x1="488.6" y1="74.1" x2="487.0" y2="71.6" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="486.8" y1="78.1" x2="485.1" y2="85.7" stroke="#8a8f98" stroke-width="1.8" stroke-opacity="0.45"/>
+<line x1="481.1" y1="66.2" x2="475.6" y2="70.1" stroke="#8a8f98" stroke-width="1.4" stroke-opacity="0.45"/>
+<line x1="473.9" y1="78.0" x2="478.3" y2="76.8" stroke="#e0533d" stroke-width="1.4" stroke-opacity="0.45"/>
+<line x1="475.5" y1="80.1" x2="481.3" y2="75.2" stroke="#e0533d" stroke-width="1.4" stroke-opacity="0.45"/>
+<line x1="488.6" y1="74.1" x2="484.2" y2="79.7" stroke="#3d9be0" stroke-width="1.4" stroke-opacity="0.45"/>
+<circle cx="483.4" cy="74.9" r="22.0" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="483.4" y="108.9" fill="#c8d2e0" font-size="11" text-anchor="middle">alzheimer's disease</text>
+<circle cx="489.5" cy="77.6" r="10.2" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="489.5" y="99.8" fill="#c8d2e0" font-size="11" text-anchor="middle">neurodegenerative diseases</text>
+<circle cx="493.6" cy="78.1" r="8.0" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="493.6" y="98.1" fill="#c8d2e0" font-size="11" text-anchor="middle">synapse loss</text>
+<circle cx="481.0" cy="77.9" r="8.5" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="481.0" y="98.5" fill="#c8d2e0" font-size="11" text-anchor="middle">mitochondrial dysfunction</text>
+<circle cx="480.8" cy="68.8" r="8.8" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="480.8" y="89.6" fill="#c8d2e0" font-size="11" text-anchor="middle">tau protein</text>
+<circle cx="486.8" cy="78.1" r="8.5" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="486.8" y="98.6" fill="#c8d2e0" font-size="11" text-anchor="middle">oxidative stress</text>
+<circle cx="492.1" cy="83.8" r="9.1" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="492.1" y="104.9" fill="#c8d2e0" font-size="11" text-anchor="middle">nervous system</text>
+<circle cx="485.9" cy="82.4" r="7.7" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="485.9" y="102.1" fill="#c8d2e0" font-size="11" text-anchor="middle">parkinson's disease</text>
+<circle cx="491.4" cy="84.8" r="9.1" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="491.4" y="105.8" fill="#c8d2e0" font-size="11" text-anchor="middle">central nervous</text>
+<circle cx="491.1" cy="89.4" r="7.4" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="491.1" y="108.8" fill="#c8d2e0" font-size="11" text-anchor="middle">gut microbiota</text>
+<circle cx="476.9" cy="74.2" r="8.2" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="476.9" y="94.4" fill="#c8d2e0" font-size="11" text-anchor="middle">amyloid beta</text>
+<circle cx="482.1" cy="60.0" r="6.6" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="482.1" y="78.6" fill="#c8d2e0" font-size="11" text-anchor="middle">plasma p-tau</text>
+<circle cx="478.3" cy="76.8" r="8.2" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="478.3" y="97.1" fill="#c8d2e0" font-size="11" text-anchor="middle">disease progression</text>
+<circle cx="485.1" cy="85.7" r="8.2" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="485.1" y="106.0" fill="#c8d2e0" font-size="11" text-anchor="middle">therapeutic target</text>
+<circle cx="483.4" cy="84.6" r="7.7" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="483.4" y="104.3" fill="#c8d2e0" font-size="11" text-anchor="middle">innate immune</text>
+<circle cx="473.4" cy="76.1" r="8.0" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="473.4" y="96.0" fill="#c8d2e0" font-size="11" text-anchor="middle">genetic risk</text>
+<circle cx="478.0" cy="66.7" r="7.7" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="478.0" y="86.3" fill="#c8d2e0" font-size="11" text-anchor="middle">neurofibrillary tangles</text>
+<circle cx="489.2" cy="60.3" r="7.1" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="489.2" y="79.4" fill="#c8d2e0" font-size="11" text-anchor="middle">prion-like propagation</text>
+<circle cx="487.7" cy="64.2" r="7.7" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="487.7" y="83.9" fill="#c8d2e0" font-size="11" text-anchor="middle">cerebrospinal fluid</text>
+<circle cx="497.6" cy="81.8" r="6.8" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="497.6" y="100.7" fill="#c8d2e0" font-size="11" text-anchor="middle">complement proteins</text>
+<circle cx="495.2" cy="75.7" r="7.1" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="495.2" y="94.8" fill="#c8d2e0" font-size="11" text-anchor="middle">synapse elimination</text>
+<circle cx="495.2" cy="79.7" r="7.1" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="495.2" y="98.9" fill="#c8d2e0" font-size="11" text-anchor="middle">complement system</text>
+<circle cx="475.6" cy="70.1" r="7.4" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="475.6" y="89.5" fill="#c8d2e0" font-size="11" text-anchor="middle">tau pathology</text>
+<circle cx="474.6" cy="67.7" r="7.7" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="474.6" y="87.3" fill="#c8d2e0" font-size="11" text-anchor="middle">risk factors</text>
+<circle cx="487.0" cy="71.6" r="7.7" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="487.0" y="91.3" fill="#c8d2e0" font-size="11" text-anchor="middle">underlying mechanisms</text>
+<circle cx="494.4" cy="70.0" r="7.7" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="494.4" y="89.7" fill="#c8d2e0" font-size="11" text-anchor="middle">neuronal dysfunction</text>
+<circle cx="477.7" cy="72.4" r="7.7" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="477.7" y="92.1" fill="#c8d2e0" font-size="11" text-anchor="middle">cognitive impairment</text>
+<circle cx="60.0" cy="136.7" r="6.0" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="60.0" y="154.7" fill="#c8d2e0" font-size="11" text-anchor="middle">disease alzheimer's</text>
+<circle cx="492.8" cy="68.8" r="7.4" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="492.8" y="88.2" fill="#c8d2e0" font-size="11" text-anchor="middle">competing interests</text>
+<circle cx="487.9" cy="81.0" r="7.4" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="487.9" y="100.4" fill="#c8d2e0" font-size="11" text-anchor="middle">cognitive decline</text>
+<circle cx="499.9" cy="78.2" r="6.8" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="499.9" y="97.0" fill="#c8d2e0" font-size="11" text-anchor="middle">synaptic pruning</text>
+<circle cx="880.0" cy="250.4" r="6.3" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="880.0" y="268.7" fill="#c8d2e0" font-size="11" text-anchor="middle">p-tau biomarkers</text>
+<circle cx="482.7" cy="90.0" r="7.4" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="482.7" y="109.4" fill="#c8d2e0" font-size="11" text-anchor="middle">amyloid cascade</text>
+<circle cx="477.4" cy="84.5" r="7.1" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="477.4" y="103.6" fill="#c8d2e0" font-size="11" text-anchor="middle">neuronal damage</text>
+<circle cx="474.1" cy="87.7" r="6.6" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="474.1" y="106.3" fill="#c8d2e0" font-size="11" text-anchor="middle">hippocampal</text>
+<circle cx="473.9" cy="78.0" r="7.7" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="473.9" y="97.7" fill="#c8d2e0" font-size="11" text-anchor="middle">apoe4</text>
+<circle cx="474.6" cy="84.2" r="6.8" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="474.6" y="103.0" fill="#c8d2e0" font-size="11" text-anchor="middle">autophagy</text>
+<circle cx="481.6" cy="85.4" r="7.1" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="481.6" y="104.5" fill="#c8d2e0" font-size="11" text-anchor="middle">synuclein</text>
+<circle cx="476.3" cy="61.0" r="6.8" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="476.3" y="79.9" fill="#c8d2e0" font-size="11" text-anchor="middle">abeta</text>
+<circle cx="479.9" cy="61.3" r="6.8" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="479.9" y="80.2" fill="#c8d2e0" font-size="11" text-anchor="middle">memory</text>
+<circle cx="484.4" cy="60.7" r="6.8" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="484.4" y="79.5" fill="#c8d2e0" font-size="11" text-anchor="middle">p-tau217</text>
+<circle cx="481.2" cy="72.4" r="7.1" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="481.2" y="91.5" fill="#c8d2e0" font-size="11" text-anchor="middle">tauopathy</text>
+<circle cx="479.7" cy="83.5" r="6.8" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="479.7" y="102.3" fill="#c8d2e0" font-size="11" text-anchor="middle">fibrils</text>
+<circle cx="493.2" cy="80.7" r="7.4" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="493.2" y="100.1" fill="#c8d2e0" font-size="11" text-anchor="middle">synapses</text>
+<circle cx="475.5" cy="80.1" r="7.7" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="475.5" y="99.8" fill="#c8d2e0" font-size="11" text-anchor="middle">lipid</text>
+<circle cx="486.5" cy="84.1" r="8.0" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="486.5" y="104.0" fill="#c8d2e0" font-size="11" text-anchor="middle">parkinson</text>
+<circle cx="481.1" cy="66.2" r="8.2" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="481.1" y="86.5" fill="#c8d2e0" font-size="11" text-anchor="middle">diagnosis</text>
+<circle cx="481.3" cy="75.2" r="7.4" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="481.3" y="94.6" fill="#c8d2e0" font-size="11" text-anchor="middle">vascular</text>
+<circle cx="484.2" cy="79.7" r="7.4" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="484.2" y="99.1" fill="#c8d2e0" font-size="11" text-anchor="middle">mutations</text>
+<circle cx="497.2" cy="91.2" r="7.1" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="497.2" y="110.3" fill="#c8d2e0" font-size="11" text-anchor="middle">dysbiosis</text>
+<circle cx="488.6" cy="74.1" r="7.1" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="488.6" y="93.2" fill="#c8d2e0" font-size="11" text-anchor="middle">mitochondria</text>
+<circle cx="492.7" cy="63.2" r="6.8" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="492.7" y="82.0" fill="#c8d2e0" font-size="11" text-anchor="middle">astrocytic</text>
+<circle cx="477.0" cy="78.6" r="8.2" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="477.0" y="98.8" fill="#c8d2e0" font-size="11" text-anchor="middle">apoe</text>
+<circle cx="484.8" cy="66.5" r="7.1" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="484.8" y="85.7" fill="#c8d2e0" font-size="11" text-anchor="middle">amyloid-beta</text>
+<circle cx="471.1" cy="79.3" r="7.1" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="471.1" y="98.4" fill="#c8d2e0" font-size="11" text-anchor="middle">cholesterol</text>
+<circle cx="490.1" cy="70.8" r="8.2" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="490.1" y="91.0" fill="#c8d2e0" font-size="11" text-anchor="middle">dependent</text>
+<circle cx="669.6" cy="500.0" r="6.6" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="669.6" y="518.6" fill="#c8d2e0" font-size="11" text-anchor="middle">precision</text>
+<circle cx="496.8" cy="93.5" r="6.6" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="496.8" y="112.1" fill="#c8d2e0" font-size="11" text-anchor="middle">microbial</text>
+<circle cx="473.6" cy="73.3" r="7.7" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="473.6" y="93.0" fill="#c8d2e0" font-size="11" text-anchor="middle">gene</text>
+<circle cx="470.9" cy="70.6" r="7.4" fill="#1b2230" stroke="#4a90d9" stroke-width="2"/>
+<text x="470.9" y="90.0" fill="#c8d2e0" font-size="11" text-anchor="middle">signaling</text>
+</svg></div>
+<div class="grid"><div class="card">
+<div class="chead"><span class="id">H001</span>
+<span class="badge" style="background:#d9a521">contested</span>
+<span class="conf">conf 0.516 · nov 0.833 · rv 0.683</span></div>
+<div class="stmt">The effect of "dysbiosis" on "microbial" is contested</div>
+<div class="rat">1 raising vs 1 lowering statement(s) across 2 source(s).</div>
+<div class="evs"><div class="ev"><span class="tag -">-</span><span class="src">pm_41010510</span> Individuals with ASD commonly exhibit gut dysbiosis characterized by reduced microbial diversity (notably lower Bifidobacterium and Firmicutes) and overpresentation of potentially pathogenic taxa (e.g., Clostridia, Desulfovibrio, Enterobacteriaceae).</div><div class="ev"><span class="tag 0">0</span><span class="src">pm_41010510</span> Dysbiosis is associated with increased intestinal permeability ("leaky gut") and newly activated and altered microbial metabolite profiles, such as short-chain fatty acids (SCFAs) and lipopolysaccharides (LPSs).</div><div class="ev"><span class="tag +">+</span><span class="src">pm_41010510</span> Dysbiosis is associated with increased intestinal permeability ("leaky gut") and newly activated and altered microbial metabolite profiles, such as short-chain fatty acids (SCFAs) and lipopolysaccharides (LPSs).</div></div>
+<div class="test">Test: Design a head-to-head experiment holding context constant; the contested relation resolves to whichever direction replicates.</div></div><div class="card">
+<div class="chead"><span class="id">H002</span>
+<span class="badge" style="background:#d9a521">contested</span>
+<span class="conf">conf 0.422 · nov 1.0 · rv 0.681</span></div>
+<div class="stmt">The effect of "amyloid-beta" on "memory" is contested</div>
+<div class="rat">1 raising vs 1 lowering statement(s) across 1 source(s).</div>
+<div class="evs"><div class="ev"><span class="tag -">-</span><span class="src">pm_16541076</span> A specific amyloid-beta protein assembly in the brain impairs memory.</div><div class="ev"><span class="tag +">+</span><span class="src">pm_16541076</span> We found that memory deficits in middle-aged Tg2576 mice are caused by the extracellular accumulation of a 56-kDa soluble amyloid-beta assembly, which we term Abeta 56 (Abeta star 56).</div></div>
+<div class="test">Test: Design a head-to-head experiment holding context constant; the contested relation resolves to whichever direction replicates.</div></div><div class="card">
+<div class="chead"><span class="id">H003</span>
+<span class="badge" style="background:#d9a521">contested</span>
+<span class="conf">conf 0.727 · nov 0.167 · rv 0.55</span></div>
+<div class="stmt">The effect of "nervous system" on "neurodegenerative diseases" is contested</div>
+<div class="rat">1 raising vs 1 lowering statement(s) across 6 source(s).</div>
+<div class="evs"><div class="ev"><span class="tag +">+</span><span class="src">pm_37269968</span> Misfolded proteins in the central nervous system can induce oxidative damage, which can contribute to neurodegenerative diseases in the mitochondria.</div><div class="ev"><span class="tag -">-</span><span class="src">pm_37269968</span> Misfolded proteins in the central nervous system can induce oxidative damage, which can contribute to neurodegenerative diseases in the mitochondria.</div></div>
+<div class="test">Test: Design a head-to-head experiment holding context constant; the contested relation resolves to whichever direction replicates.</div></div><div class="card">
+<div class="chead"><span class="id">H004</span>
+<span class="badge" style="background:#e0533d">causal</span>
+<span class="conf">conf 0.222 · nov 1.0 · rv 0.549</span></div>
+<div class="stmt">"abeta" suppresses "memory"</div>
+<div class="rat">2 directional statement(s) across 1 source(s); net polarity -.</div>
+<div class="evs"><div class="ev"><span class="tag -">-</span><span class="src">pm_16541076</span> Abeta 56 purified from the brains of impaired Tg2576 mice disrupts memory when administered to young rats.</div><div class="ev"><span class="tag -">-</span><span class="src">pm_16541076</span> We propose that Abeta 56 impairs memory independently of plaques or neuronal loss, and may contribute to cognitive deficits associated with Alzheimer's disease.</div></div>
+<div class="test">Test: Perturb the subject (knock-down / over-express / dose) and measure the object in a controlled assay; the claim fails if the effect is absent.</div></div><div class="card">
+<div class="chead"><span class="id">H005</span>
+<span class="badge" style="background:#e0533d">causal</span>
+<span class="conf">conf 0.172 · nov 1.0 · rv 0.523</span></div>
+<div class="stmt">"autophagy" suppresses "hippocampal"</div>
+<div class="rat">1 directional statement(s) across 1 source(s); net polarity -.</div>
+<div class="evs"><div class="ev"><span class="tag -">-</span><span class="src">pm_39097923</span> In hippocampal neuronal AD model, HKL increased neuronal activity, attenuated neuronal apoptosis and Aβ aggregation, activated SIRT3 and mitochondrial autophagy, reduced mitochondrial and neuronal ROS, and elevated mitochondrial membrane potential.</div></div>
+<div class="test">Test: Perturb the subject (knock-down / over-express / dose) and measure the object in a controlled assay; the claim fails if the effect is absent.</div></div><div class="card">
+<div class="chead"><span class="id">H006</span>
+<span class="badge" style="background:#e0533d">causal</span>
+<span class="conf">conf 0.172 · nov 1.0 · rv 0.519</span></div>
+<div class="stmt">"autophagy" suppresses "neuronal damage"</div>
+<div class="rat">1 directional statement(s) across 1 source(s); net polarity -.</div>
+<div class="evs"><div class="ev"><span class="tag -">-</span><span class="src">pm_39097923</span> HKL activates SIRT3-mediated mitochondrial autophagy to mitigate hippocampal neuronal damage in AD.</div></div>
+<div class="test">Test: Perturb the subject (knock-down / over-express / dose) and measure the object in a controlled assay; the claim fails if the effect is absent.</div></div><div class="card">
+<div class="chead"><span class="id">H007</span>
+<span class="badge" style="background:#e0533d">causal</span>
+<span class="conf">conf 0.266 · nov 0.833 · rv 0.516</span></div>
+<div class="stmt">"complement system" promotes "synapses"</div>
+<div class="rat">1 directional statement(s) across 2 source(s); net polarity +.</div>
+<div class="evs"><div class="ev"><span class="tag +">+</span><span class="src">pm_40713246</span> In AD, dysregulation of the complement system contributes to excessive microglial phagocytosis of synapses, with such synaptic loss representing the major correlate to cognitive decline in the course of the disease.</div></div>
+<div class="test">Test: Perturb the subject (knock-down / over-express / dose) and measure the object in a controlled assay; the claim fails if the effect is absent.</div></div><div class="card">
+<div class="chead"><span class="id">H008</span>
+<span class="badge" style="background:#e0533d">causal</span>
+<span class="conf">conf 0.172 · nov 1.0 · rv 0.515</span></div>
+<div class="stmt">"mutations" promotes "tauopathy"</div>
+<div class="rat">1 directional statement(s) across 1 source(s); net polarity +.</div>
+<div class="evs"><div class="ev"><span class="tag +">+</span><span class="src">pm_30742061</span> However, large gaps in our knowledge remain regarding how various FTDP-17-linked tau mutations promote tau aggregation and neurodegeneration, and, more generally, how the tauopathy is linked to neurodegeneration.</div></div>
+<div class="test">Test: Perturb the subject (knock-down / over-express / dose) and measure the object in a controlled assay; the claim fails if the effect is absent.</div></div><div class="card">
+<div class="chead"><span class="id">H009</span>
+<span class="badge" style="background:#e0533d">causal</span>
+<span class="conf">conf 0.172 · nov 1.0 · rv 0.515</span></div>
+<div class="stmt">"mitochondria" suppresses "mutations"</div>
+<div class="rat">1 directional statement(s) across 1 source(s); net polarity -.</div>
+<div class="evs"><div class="ev"><span class="tag -">-</span><span class="src">tau_35063084</span> We showed that FTD mutations impair bioenergetics and markedly diminished Tau's interaction with mitochondria proteins, which were downregulated in AD brains of multiple cohorts and correlated with disease severity.</div></div>
+<div class="test">Test: Perturb the subject (knock-down / over-express / dose) and measure the object in a controlled assay; the claim fails if the effect is absent.</div></div><div class="card">
+<div class="chead"><span class="id">H010</span>
+<span class="badge" style="background:#e0533d">causal</span>
+<span class="conf">conf 0.266 · nov 0.833 · rv 0.512</span></div>
+<div class="stmt">"gene" promotes "lipid"</div>
+<div class="rat">1 directional statement(s) across 2 source(s); net polarity +.</div>
+<div class="evs"><div class="ev"><span class="tag +">+</span><span class="src">pm_41224653</span> We review emerging APOE-related therapeutic strategies designed to address these mechanisms directly, including structure correctors to restore normal protein folding, agents that enhance lipidation and receptor-mediated lipid transport, approaches that modulate downstream inflammatory responses, an</div></div>
+<div class="test">Test: Perturb the subject (knock-down / over-express / dose) and measure the object in a controlled assay; the claim fails if the effect is absent.</div></div><div class="card">
+<div class="chead"><span class="id">H011</span>
+<span class="badge" style="background:#e0533d">causal</span>
+<span class="conf">conf 0.172 · nov 1.0 · rv 0.511</span></div>
+<div class="stmt">"gene" promotes "tauopathy"</div>
+<div class="rat">1 directional statement(s) across 1 source(s); net polarity +.</div>
+<div class="evs"><div class="ev"><span class="tag 0">0</span><span class="src">pm_30742061</span> Mutations in the MAPT gene that encodes tau can cause frontotemporal dementia with parkinsonism linked to chromosome 17 (FTDP-17), providing the clearest evidence that tauopathy plays a causal role in neurodegeneration.</div><div class="ev"><span class="tag +">+</span><span class="src">pm_30742061</span> The hypothesized mechanisms by which mutations in the MAPT gene promote tauopathy are quite varied and may not provide definitive insights into how tauopathy arises in the absence of mutation.</div></div>
+<div class="test">Test: Perturb the subject (knock-down / over-express / dose) and measure the object in a controlled assay; the claim fails if the effect is absent.</div></div><div class="card">
+<div class="chead"><span class="id">H012</span>
+<span class="badge" style="background:#e0533d">causal</span>
+<span class="conf">conf 0.172 · nov 1.0 · rv 0.511</span></div>
+<div class="stmt">"cognitive impairment" promotes "fibrils"</div>
+<div class="rat">1 directional statement(s) across 1 source(s); net polarity +.</div>
+<div class="evs"><div class="ev"><span class="tag +">+</span><span class="src">pm_35552614</span> Injection of the tau-modified α-synuclein fibrils into the striatum of mice induces more severe α-synuclein pathology, motor dysfunction and cognitive impairment when compared with the mice injected with pure α-synuclein fibrils.</div></div>
+<div class="test">Test: Perturb the subject (knock-down / over-express / dose) and measure the object in a controlled assay; the claim fails if the effect is absent.</div></div><div class="card">
+<div class="chead"><span class="id">H013</span>
+<span class="badge" style="background:#e0533d">causal</span>
+<span class="conf">conf 0.172 · nov 1.0 · rv 0.511</span></div>
+<div class="stmt">"innate immune" suppresses "lipid"</div>
+<div class="rat">1 directional statement(s) across 1 source(s); net polarity -.</div>
+<div class="evs"><div class="ev"><span class="tag -">-</span><span class="src">pm_37805344</span> A growing collection of studies in iPSC models, knock-in mice, and human postmortem brain tissue have demonstrated that APOE4 expression in astrocytes and microglia is associated with the accumulation of cytoplasmic lipid droplets, defects in endolysosomal trafficking, impaired mitochondrial metabol</div></div>
+<div class="test">Test: Perturb the subject (knock-down / over-express / dose) and measure the object in a controlled assay; the claim fails if the effect is absent.</div></div><div class="card">
+<div class="chead"><span class="id">H014</span>
+<span class="badge" style="background:#e0533d">causal</span>
+<span class="conf">conf 0.172 · nov 1.0 · rv 0.511</span></div>
+<div class="stmt">"lipid" promotes "vascular"</div>
+<div class="rat">1 directional statement(s) across 1 source(s); net polarity +.</div>
+<div class="evs"><div class="ev"><span class="tag +">+</span><span class="src">pm_41224653</span> These changes disrupt lipid homeostasis, increase risk of chronic unresolved neuroinflammation and vascular inflammation, and cause breakdown of the blood-brain barrier (BBB), thus increasing neuronal vulnerability to disease pathology and elevating risk for Alzheimer's disease (AD).</div></div>
+<div class="test">Test: Perturb the subject (knock-down / over-express / dose) and measure the object in a controlled assay; the claim fails if the effect is absent.</div></div></div></body></html>

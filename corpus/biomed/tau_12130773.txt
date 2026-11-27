@@ -1,0 +1,30 @@
+# PMID 12130773 [tau]
+
+1. Science. 2002 Jul 19;297(5580):353-6. doi: 10.1126/science.1072994.
+
+The amyloid hypothesis of Alzheimer's disease: progress and problems on the road 
+to therapeutics.
+
+Hardy J(1), Selkoe DJ.
+
+Author information:
+(1)Laboratories of Neurogenetics, National Institute on Aging, Bethesda, MD 
+20892, USA.
+
+Erratum in
+    Science 2002 Sep 27;297(5590):2209.
+
+Comment in
+    Science. 2002 Nov 1;298(5595):962-4; author reply 962-4. doi: 
+10.1126/science.298.5595.962.
+
+It has been more than 10 years since it was first proposed that the 
+neurodegeneration in Alzheimer's disease (AD) may be caused by deposition of 
+amyloid beta-peptide (Abeta) in plaques in brain tissue. According to the 
+amyloid hypothesis, accumulation of Abeta in the brain is the primary influence 
+driving AD pathogenesis. The rest of the disease process, including formation of 
+neurofibrillary tangles containing tau protein, is proposed to result from an 
+imbalance between Abeta production and Abeta clearance.
+
+DOI: 10.1126/science.1072994
+PMID: 12130773 [Indexed for MEDLINE]

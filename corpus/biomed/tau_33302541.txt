@@ -1,0 +1,35 @@
+# PMID 33302541 [tau]
+
+1. Molecules. 2020 Dec 8;25(24):5789. doi: 10.3390/molecules25245789.
+
+Comprehensive Review on Alzheimer's Disease: Causes and Treatment.
+
+Breijyeh Z(1), Karaman R(1).
+
+Author information:
+(1)Pharmaceutical Sciences Department, Faculty of Pharmacy, Al-Quds University, 
+Jerusalem 20002, Palestine.
+
+Alzheimer's disease (AD) is a disorder that causes degeneration of the cells in 
+the brain and it is the main cause of dementia, which is characterized by a 
+decline in thinking and independence in personal daily activities. AD is 
+considered a multifactorial disease: two main hypotheses were proposed as a 
+cause for AD, cholinergic and amyloid hypotheses. Additionally, several risk 
+factors such as increasing age, genetic factors, head injuries, vascular 
+diseases, infections, and environmental factors play a role in the disease. 
+Currently, there are only two classes of approved drugs to treat AD, including 
+inhibitors to cholinesterase enzyme and antagonists to N-methyl d-aspartate 
+(NMDA), which are effective only in treating the symptoms of AD, but do not cure 
+or prevent the disease. Nowadays, the research is focusing on understanding AD 
+pathology by targeting several mechanisms, such as abnormal tau protein 
+metabolism, β-amyloid, inflammatory response, and cholinergic and free radical 
+damage, aiming to develop successful treatments that are capable of stopping or 
+modifying the course of AD. This review discusses currently available drugs and 
+future theories for the development of new therapies for AD, such as 
+disease-modifying therapeutics (DMT), chaperones, and natural compounds.
+
+DOI: 10.3390/molecules25245789
+PMCID: PMC7764106
+PMID: 33302541 [Indexed for MEDLINE]
+
+Conflict of interest statement: The authors declare no conflict of interest.

@@ -1,0 +1,35 @@
+# PMID 37450931 [amyloid]
+
+1. Aging Dis. 2024 Feb 1;15(1):43-73. doi: 10.14336/AD.2023.0608.
+
+Alzheimer's Disease Puzzle: Delving into Pathogenesis Hypotheses.
+
+Nasb M(1), Tao W(1), Chen N(1).
+
+Author information:
+(1)Tianjiu Research and Development Center for Exercise Nutrition and Foods, 
+Hubei Key Laboratory of Exercise Training and Monitoring, College of Sports 
+Medicine, Wuhan Sports University, Wuhan 430079, China.
+
+Alzheimer's disease (AD) is a prevalent neurodegenerative disease characterized 
+by both amnestic and non-amnestic clinical manifestations. It accounts for 
+approximately 60-70% of all dementia cases worldwide. With the increasing number 
+of AD patients, elucidating underlying mechanisms and developing corresponding 
+interventional strategies are necessary. Hypotheses about AD such as amyloid 
+cascade, Tau hyper-phosphorylation, neuroinflammation, oxidative stress, 
+mitochondrial dysfunction, cholinergic, and vascular hypotheses are not mutually 
+exclusive, and all of them play a certain role in the development of AD. The 
+amyloid cascade hypothesis is currently the most widely studied; however, other 
+hypotheses are also gaining support. This article summarizes the recent evidence 
+regarding major pathological hypotheses of AD and their potential interplay, as 
+well as the strengths and weaknesses of each hypothesis and their implications 
+for the development of effective treatments. This could stimulate further 
+studies and promote the development of more effective therapeutic strategies for 
+AD.
+
+DOI: 10.14336/AD.2023.0608
+PMCID: PMC10796101
+PMID: 37450931 [Indexed for MEDLINE]
+
+Conflict of interest statement: Conflicts of interest The authors declare no 
+conflict of interest.

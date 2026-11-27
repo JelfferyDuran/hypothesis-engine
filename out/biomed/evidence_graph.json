@@ -1,0 +1,1674 @@
+{
+  "nodes": [
+    {
+      "id": "alzheimer's disease",
+      "sources": 57
+    },
+    {
+      "id": "neurodegenerative diseases",
+      "sources": 15
+    },
+    {
+      "id": "synapse loss",
+      "sources": 7
+    },
+    {
+      "id": "mitochondrial dysfunction",
+      "sources": 9
+    },
+    {
+      "id": "tau protein",
+      "sources": 10
+    },
+    {
+      "id": "oxidative stress",
+      "sources": 9
+    },
+    {
+      "id": "nervous system",
+      "sources": 11
+    },
+    {
+      "id": "parkinson's disease",
+      "sources": 6
+    },
+    {
+      "id": "central nervous",
+      "sources": 11
+    },
+    {
+      "id": "gut microbiota",
+      "sources": 5
+    },
+    {
+      "id": "amyloid beta",
+      "sources": 8
+    },
+    {
+      "id": "plasma p-tau",
+      "sources": 2
+    },
+    {
+      "id": "disease progression",
+      "sources": 8
+    },
+    {
+      "id": "therapeutic target",
+      "sources": 8
+    },
+    {
+      "id": "innate immune",
+      "sources": 6
+    },
+    {
+      "id": "genetic risk",
+      "sources": 7
+    },
+    {
+      "id": "neurofibrillary tangles",
+      "sources": 6
+    },
+    {
+      "id": "prion-like propagation",
+      "sources": 4
+    },
+    {
+      "id": "cerebrospinal fluid",
+      "sources": 6
+    },
+    {
+      "id": "complement proteins",
+      "sources": 3
+    },
+    {
+      "id": "synapse elimination",
+      "sources": 4
+    },
+    {
+      "id": "complement system",
+      "sources": 4
+    },
+    {
+      "id": "tau pathology",
+      "sources": 5
+    },
+    {
+      "id": "risk factors",
+      "sources": 6
+    },
+    {
+      "id": "underlying mechanisms",
+      "sources": 6
+    },
+    {
+      "id": "neuronal dysfunction",
+      "sources": 6
+    },
+    {
+      "id": "cognitive impairment",
+      "sources": 6
+    },
+    {
+      "id": "disease alzheimer's",
+      "sources": 0
+    },
+    {
+      "id": "competing interests",
+      "sources": 5
+    },
+    {
+      "id": "cognitive decline",
+      "sources": 5
+    },
+    {
+      "id": "synaptic pruning",
+      "sources": 3
+    },
+    {
+      "id": "p-tau biomarkers",
+      "sources": 1
+    },
+    {
+      "id": "amyloid cascade",
+      "sources": 5
+    },
+    {
+      "id": "neuronal damage",
+      "sources": 4
+    },
+    {
+      "id": "hippocampal",
+      "sources": 2
+    },
+    {
+      "id": "apoe4",
+      "sources": 6
+    },
+    {
+      "id": "autophagy",
+      "sources": 3
+    },
+    {
+      "id": "synuclein",
+      "sources": 4
+    },
+    {
+      "id": "abeta",
+      "sources": 3
+    },
+    {
+      "id": "memory",
+      "sources": 3
+    },
+    {
+      "id": "p-tau217",
+      "sources": 3
+    },
+    {
+      "id": "tauopathy",
+      "sources": 4
+    },
+    {
+      "id": "fibrils",
+      "sources": 3
+    },
+    {
+      "id": "synapses",
+      "sources": 5
+    },
+    {
+      "id": "lipid",
+      "sources": 6
+    },
+    {
+      "id": "parkinson",
+      "sources": 7
+    },
+    {
+      "id": "diagnosis",
+      "sources": 8
+    },
+    {
+      "id": "vascular",
+      "sources": 5
+    },
+    {
+      "id": "mutations",
+      "sources": 5
+    },
+    {
+      "id": "dysbiosis",
+      "sources": 4
+    },
+    {
+      "id": "mitochondria",
+      "sources": 4
+    },
+    {
+      "id": "astrocytic",
+      "sources": 3
+    },
+    {
+      "id": "apoe",
+      "sources": 8
+    },
+    {
+      "id": "amyloid-beta",
+      "sources": 4
+    },
+    {
+      "id": "cholesterol",
+      "sources": 4
+    },
+    {
+      "id": "dependent",
+      "sources": 8
+    },
+    {
+      "id": "precision",
+      "sources": 2
+    },
+    {
+      "id": "microbial",
+      "sources": 2
+    },
+    {
+      "id": "gene",
+      "sources": 6
+    },
+    {
+      "id": "signaling",
+      "sources": 5
+    }
+  ],
+  "edges": [
+    {
+      "source": "alzheimer's disease",
+      "target": "neurodegenerative diseases",
+      "weight": 11,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "parkinson",
+      "weight": 4,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "parkinson's disease",
+      "weight": 4,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "neurodegenerative diseases",
+      "target": "parkinson",
+      "weight": 4,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "neurodegenerative diseases",
+      "target": "parkinson's disease",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "parkinson",
+      "target": "parkinson's disease",
+      "weight": 6,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "amyloid cascade",
+      "weight": 4,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "amyloid-beta",
+      "weight": 4,
+      "polarity": "assoc",
+      "explicit": 1
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "cerebrospinal fluid",
+      "weight": 6,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "cognitive impairment",
+      "weight": 5,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "dependent",
+      "weight": 6,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "diagnosis",
+      "weight": 7,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "neurofibrillary tangles",
+      "weight": 6,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "neuronal dysfunction",
+      "weight": 4,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "tau protein",
+      "weight": 10,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amyloid-beta",
+      "target": "neurofibrillary tangles",
+      "weight": 1,
+      "polarity": "assoc",
+      "explicit": 1
+    },
+    {
+      "source": "cerebrospinal fluid",
+      "target": "dependent",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "cerebrospinal fluid",
+      "target": "diagnosis",
+      "weight": 5,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "cognitive impairment",
+      "target": "diagnosis",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "cognitive impairment",
+      "target": "neurofibrillary tangles",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "cognitive impairment",
+      "target": "tau protein",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "dependent",
+      "target": "neuronal dysfunction",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "dependent",
+      "target": "tau protein",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "diagnosis",
+      "target": "neurofibrillary tangles",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "diagnosis",
+      "target": "tau protein",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "neurofibrillary tangles",
+      "target": "tau protein",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "disease progression",
+      "weight": 7,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "neuronal damage",
+      "weight": 4,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "therapeutic target",
+      "weight": 7,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amyloid cascade",
+      "target": "therapeutic target",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "disease progression",
+      "target": "neurodegenerative diseases",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "neurodegenerative diseases",
+      "target": "therapeutic target",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "neuronal damage",
+      "target": "therapeutic target",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "mitochondrial dysfunction",
+      "weight": 7,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "oxidative stress",
+      "weight": 9,
+      "polarity": "raise",
+      "explicit": 1
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "underlying mechanisms",
+      "weight": 4,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "vascular",
+      "weight": 4,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "mitochondrial dysfunction",
+      "target": "oxidative stress",
+      "weight": 5,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "mitochondrial dysfunction",
+      "target": "underlying mechanisms",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "mitochondrial dysfunction",
+      "target": "vascular",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "oxidative stress",
+      "target": "underlying mechanisms",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "competing interests",
+      "weight": 5,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "apoe",
+      "weight": 7,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "astrocytic",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "genetic risk",
+      "weight": 7,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "risk factors",
+      "weight": 6,
+      "polarity": "raise",
+      "explicit": 1
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "tau pathology",
+      "weight": 5,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "apoe",
+      "target": "disease progression",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "apoe",
+      "target": "genetic risk",
+      "weight": 7,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "apoe",
+      "target": "tau pathology",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "disease progression",
+      "target": "genetic risk",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "disease progression",
+      "target": "risk factors",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "genetic risk",
+      "target": "tau pathology",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "neurofibrillary tangles",
+      "target": "tau pathology",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "cognitive decline",
+      "weight": 4,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "synapse loss",
+      "weight": 4,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "synapses",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "cognitive decline",
+      "target": "neurodegenerative diseases",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "cognitive decline",
+      "target": "synapse loss",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 1
+    },
+    {
+      "source": "cognitive decline",
+      "target": "synapses",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 1
+    },
+    {
+      "source": "cognitive decline",
+      "target": "therapeutic target",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "competing interests",
+      "target": "neurodegenerative diseases",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "neurodegenerative diseases",
+      "target": "synapse loss",
+      "weight": 4,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "neurodegenerative diseases",
+      "target": "synapses",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "synapse loss",
+      "target": "synapses",
+      "weight": 5,
+      "polarity": "lower",
+      "explicit": 1
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "innate immune",
+      "weight": 5,
+      "polarity": "raise",
+      "explicit": 1
+    },
+    {
+      "source": "disease progression",
+      "target": "innate immune",
+      "weight": 1,
+      "polarity": "raise",
+      "explicit": 1
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "central nervous",
+      "weight": 6,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "nervous system",
+      "weight": 6,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amyloid-beta",
+      "target": "neurodegenerative diseases",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "central nervous",
+      "target": "nervous system",
+      "weight": 11,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "central nervous",
+      "target": "neurodegenerative diseases",
+      "weight": 6,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "central nervous",
+      "target": "parkinson",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "central nervous",
+      "target": "parkinson's disease",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "nervous system",
+      "target": "neurodegenerative diseases",
+      "weight": 6,
+      "polarity": "contested",
+      "explicit": 2
+    },
+    {
+      "source": "nervous system",
+      "target": "parkinson",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "nervous system",
+      "target": "parkinson's disease",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "amyloid beta",
+      "weight": 8,
+      "polarity": "raise",
+      "explicit": 1
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "gut microbiota",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "signaling",
+      "weight": 4,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amyloid beta",
+      "target": "signaling",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amyloid beta",
+      "target": "neurofibrillary tangles",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amyloid beta",
+      "target": "neuronal damage",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "hippocampal",
+      "weight": 2,
+      "polarity": "lower",
+      "explicit": 1
+    },
+    {
+      "source": "central nervous",
+      "target": "oxidative stress",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "dependent",
+      "target": "oxidative stress",
+      "weight": 2,
+      "polarity": "raise",
+      "explicit": 1
+    },
+    {
+      "source": "dependent",
+      "target": "underlying mechanisms",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "nervous system",
+      "target": "oxidative stress",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "gene",
+      "weight": 6,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "lipid",
+      "weight": 5,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "disease progression",
+      "target": "gene",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "disease progression",
+      "target": "lipid",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "gene",
+      "target": "lipid",
+      "weight": 2,
+      "polarity": "raise",
+      "explicit": 1
+    },
+    {
+      "source": "gene",
+      "target": "signaling",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "abeta",
+      "target": "alzheimer's disease",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 1
+    },
+    {
+      "source": "abeta",
+      "target": "memory",
+      "weight": 1,
+      "polarity": "lower",
+      "explicit": 2
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "memory",
+      "weight": 3,
+      "polarity": "raise",
+      "explicit": 3
+    },
+    {
+      "source": "amyloid-beta",
+      "target": "memory",
+      "weight": 1,
+      "polarity": "contested",
+      "explicit": 2
+    },
+    {
+      "source": "central nervous",
+      "target": "complement proteins",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "central nervous",
+      "target": "complement system",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "central nervous",
+      "target": "synapse loss",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "central nervous",
+      "target": "synapses",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "complement proteins",
+      "target": "complement system",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "complement proteins",
+      "target": "nervous system",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "complement proteins",
+      "target": "neurodegenerative diseases",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "complement proteins",
+      "target": "synapse elimination",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "complement proteins",
+      "target": "synapse loss",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "complement proteins",
+      "target": "synapses",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "complement proteins",
+      "target": "synaptic pruning",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "complement system",
+      "target": "nervous system",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "complement system",
+      "target": "neurodegenerative diseases",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "complement system",
+      "target": "synapse elimination",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "complement system",
+      "target": "synapse loss",
+      "weight": 4,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "complement system",
+      "target": "synapses",
+      "weight": 2,
+      "polarity": "raise",
+      "explicit": 1
+    },
+    {
+      "source": "complement system",
+      "target": "synaptic pruning",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "nervous system",
+      "target": "synapse loss",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "nervous system",
+      "target": "synapses",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "neurodegenerative diseases",
+      "target": "synapse elimination",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "neurodegenerative diseases",
+      "target": "synaptic pruning",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "synapse elimination",
+      "target": "synapse loss",
+      "weight": 4,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "synapse elimination",
+      "target": "synapses",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "synapse elimination",
+      "target": "synaptic pruning",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "synapse loss",
+      "target": "synaptic pruning",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "apoe",
+      "target": "cholesterol",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "apoe",
+      "target": "cognitive decline",
+      "weight": 1,
+      "polarity": "raise",
+      "explicit": 2
+    },
+    {
+      "source": "apoe",
+      "target": "lipid",
+      "weight": 4,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "cholesterol",
+      "target": "lipid",
+      "weight": 3,
+      "polarity": "raise",
+      "explicit": 1
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "tauopathy",
+      "weight": 4,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "neurodegenerative diseases",
+      "target": "tauopathy",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "tau pathology",
+      "target": "tauopathy",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "mutations",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "prion-like propagation",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "gene",
+      "target": "tauopathy",
+      "weight": 1,
+      "polarity": "raise",
+      "explicit": 2
+    },
+    {
+      "source": "mutations",
+      "target": "tauopathy",
+      "weight": 1,
+      "polarity": "raise",
+      "explicit": 1
+    },
+    {
+      "source": "amyloid beta",
+      "target": "gene",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amyloid cascade",
+      "target": "innate immune",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "dysbiosis",
+      "target": "gut microbiota",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "apoe4",
+      "weight": 6,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "apoe",
+      "target": "apoe4",
+      "weight": 6,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "apoe4",
+      "target": "genetic risk",
+      "weight": 6,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "apoe4",
+      "target": "lipid",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 1
+    },
+    {
+      "source": "genetic risk",
+      "target": "lipid",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "autophagy",
+      "target": "mitochondrial dysfunction",
+      "weight": 2,
+      "polarity": "raise",
+      "explicit": 1
+    },
+    {
+      "source": "diagnosis",
+      "target": "mitochondrial dysfunction",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "fibrils",
+      "target": "mitochondrial dysfunction",
+      "weight": 2,
+      "polarity": "raise",
+      "explicit": 1
+    },
+    {
+      "source": "fibrils",
+      "target": "parkinson",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "fibrils",
+      "target": "parkinson's disease",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "fibrils",
+      "target": "synuclein",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "mitochondrial dysfunction",
+      "target": "parkinson",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "mitochondrial dysfunction",
+      "target": "parkinson's disease",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "mitochondrial dysfunction",
+      "target": "synuclein",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "mutations",
+      "target": "parkinson",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "mutations",
+      "target": "parkinson's disease",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "mutations",
+      "target": "synuclein",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "parkinson",
+      "target": "synuclein",
+      "weight": 4,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "parkinson's disease",
+      "target": "synuclein",
+      "weight": 4,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "cognitive impairment",
+      "target": "fibrils",
+      "weight": 1,
+      "polarity": "raise",
+      "explicit": 1
+    },
+    {
+      "source": "cognitive impairment",
+      "target": "mitochondrial dysfunction",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "mitochondria",
+      "weight": 3,
+      "polarity": "raise",
+      "explicit": 1
+    },
+    {
+      "source": "apoe",
+      "target": "mitochondrial dysfunction",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "apoe4",
+      "target": "cognitive impairment",
+      "weight": 1,
+      "polarity": "assoc",
+      "explicit": 1
+    },
+    {
+      "source": "apoe4",
+      "target": "mitochondrial dysfunction",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "genetic risk",
+      "target": "mitochondrial dysfunction",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "mitochondria",
+      "target": "mitochondrial dysfunction",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "neurodegenerative diseases",
+      "target": "oxidative stress",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amyloid beta",
+      "target": "oxidative stress",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "amyloid beta",
+      "target": "tau protein",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "risk factors",
+      "target": "tau protein",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "innate immune",
+      "target": "therapeutic target",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "synapse elimination",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "dependent",
+      "target": "synapse elimination",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "dependent",
+      "target": "synapse loss",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "p-tau217",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "plasma p-tau",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "diagnosis",
+      "target": "p-tau217",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "diagnosis",
+      "target": "plasma p-tau",
+      "weight": 1,
+      "polarity": "raise",
+      "explicit": 1
+    },
+    {
+      "source": "p-tau217",
+      "target": "plasma p-tau",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "cholesterol",
+      "weight": 3,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "apoe4",
+      "target": "cholesterol",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "cholesterol",
+      "target": "genetic risk",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "synuclein",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "mitochondria",
+      "target": "neuronal dysfunction",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "mitochondria",
+      "target": "oxidative stress",
+      "weight": 2,
+      "polarity": "lower",
+      "explicit": 1
+    },
+    {
+      "source": "oxidative stress",
+      "target": "parkinson's disease",
+      "weight": 1,
+      "polarity": "assoc",
+      "explicit": 1
+    },
+    {
+      "source": "central nervous",
+      "target": "dysbiosis",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "central nervous",
+      "target": "microbial",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "dysbiosis",
+      "target": "microbial",
+      "weight": 2,
+      "polarity": "contested",
+      "explicit": 3
+    },
+    {
+      "source": "dysbiosis",
+      "target": "nervous system",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "microbial",
+      "target": "nervous system",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "neurodegenerative diseases",
+      "target": "vascular",
+      "weight": 1,
+      "polarity": "assoc",
+      "explicit": 1
+    },
+    {
+      "source": "central nervous",
+      "target": "innate immune",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "innate immune",
+      "target": "lipid",
+      "weight": 1,
+      "polarity": "lower",
+      "explicit": 1
+    },
+    {
+      "source": "innate immune",
+      "target": "nervous system",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "complement system",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "tau protein",
+      "target": "vascular",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "alzheimer's disease",
+      "target": "autophagy",
+      "weight": 2,
+      "polarity": "raise",
+      "explicit": 1
+    },
+    {
+      "source": "autophagy",
+      "target": "hippocampal",
+      "weight": 1,
+      "polarity": "lower",
+      "explicit": 1
+    },
+    {
+      "source": "autophagy",
+      "target": "neuronal damage",
+      "weight": 1,
+      "polarity": "lower",
+      "explicit": 1
+    },
+    {
+      "source": "mitochondria",
+      "target": "underlying mechanisms",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "oxidative stress",
+      "target": "therapeutic target",
+      "weight": 2,
+      "polarity": "assoc",
+      "explicit": 0
+    },
+    {
+      "source": "diagnosis",
+      "target": "tau pathology",
+      "weight": 1,
+      "polarity": "assoc",
+      "explicit": 1
+    },
+    {
+      "source": "apoe4",
+      "target": "disease progression",
+      "weight": 1,
+      "polarity": "raise",
+      "explicit": 1
+    },
+    {
+      "source": "lipid",
+      "target": "vascular",
+      "weight": 1,
+      "polarity": "raise",
+      "explicit": 1
+    },
+    {
+      "source": "mitochondria",
+      "target": "mutations",
+      "weight": 1,
+      "polarity": "lower",
+      "explicit": 1
+    }
+  ]
+}

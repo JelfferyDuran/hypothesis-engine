@@ -1,0 +1,40 @@
+# PMID 39914702 [neuroinflam]
+
+1. Neurosci Biobehav Rev. 2025 Mar;170:106044. doi: 
+10.1016/j.neubiorev.2025.106044. Epub 2025 Feb 4.
+
+Circadian rhythm, microglia-mediated neuroinflammation, and Alzheimer's disease.
+
+Geng F(1), Zhao N(1), Ren Q(2).
+
+Author information:
+(1)Department of Neurology, Zhongda Hospital, School of Medicine, Jiangsu 
+Provincial Key Laboratory of Brain Science and Medicine, Southeast University, 
+Nanjing 210009, China.
+(2)Department of Neurology, Zhongda Hospital, School of Medicine, Jiangsu 
+Provincial Key Laboratory of Brain Science and Medicine, Southeast University, 
+Nanjing 210009, China. Electronic address: renqingguo1976@163.com.
+
+Microglia, the brain's resident macrophages, are key mediators of 
+neuroinflammation, responding to immune pathogens and toxins. They play a 
+crucial role in clearing cellular debris, regulating synaptic plasticity, and 
+phagocytosing amyloid-β (Aβ) plaques in Alzheimer's disease (AD). Recent studies 
+indicate that microglia not only exhibit intrinsic circadian rhythms but are 
+also regulated by circadian clock genes, influencing specific functions such as 
+phagocytosis and the modulation of neuroinflammation. Disruption of the 
+circadian rhythm is closely associated with AD pathology. In this review, we 
+will provide an overview of how circadian rhythms regulate microglia-mediated 
+neuroinflammation in the progression of AD, focusing on the pathway from the 
+central nervous system (CNS) and the peripheral immune system. We also discuss 
+potential therapeutic targets, including hormone modulation, lifestyle 
+interventions, and anti-inflammatory therapies, aimed at maintaining brain 
+health in AD. This will shed light on the involvement of circadian rhythm in AD 
+and explore new avenues for AD treatment.
+
+Copyright © 2025 Elsevier Ltd. All rights reserved.
+
+DOI: 10.1016/j.neubiorev.2025.106044
+PMID: 39914702 [Indexed for MEDLINE]
+
+Conflict of interest statement: Declaration of Competing Interest The authors 
+declare no competing interests associated with the manuscript.

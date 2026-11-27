@@ -1,0 +1,52 @@
+# PMID 30126037 [tau]
+
+1. Aging Cell. 2018 Dec;17(6):e12840. doi: 10.1111/acel.12840. Epub 2018 Oct 11.
+
+Tau protein aggregation is associated with cellular senescence in the brain.
+
+Musi N(1)(2)(3), Valentine JM(1), Sickora KR(1), Baeuerle E(1), Thompson CS(1), 
+Shen Q(4), Orr ME(1)(2)(3).
+
+Author information:
+(1)Barshop Institute for Longevity and Aging Studies, University of Texas Health 
+Science Center at San Antonio, San Antonio, Texas.
+(2)San Antonio Geriatric Research, Education and Clinical Center, South Texas 
+Veterans Health Care System, San Antonio, Texas.
+(3)Glenn Biggs Institute for Alzheimer's & Neurodegenerative Diseases, San 
+Antonio, Texas.
+(4)Research Imaging Institute, University of Texas Health Science Center San 
+Antonio, San Antonio, Texas.
+
+Tau protein accumulation is the most common pathology among degenerative brain 
+diseases, including Alzheimer's disease (AD), progressive supranuclear palsy 
+(PSP), traumatic brain injury (TBI), and over twenty others. Tau-containing 
+neurofibrillary tangle (NFT) accumulation is the closest correlate with 
+cognitive decline and cell loss (Arriagada, Growdon, Hedley-Whyte, & Hyman, ), 
+yet mechanisms mediating tau toxicity are poorly understood. NFT formation does 
+not induce apoptosis (de Calignon, Spires-Jones, Pitstick, Carlson, & Hyman, 
+2009), which suggests that secondary mechanisms are driving toxicity. 
+Transcriptomic analyses of NFT-containing neurons microdissected from postmortem 
+AD brain revealed an expression profile consistent with cellular senescence. 
+This complex stress response induces aberrant cell cycle activity, adaptations 
+to maintain survival, cellular remodeling, and metabolic dysfunction. Using four 
+AD transgenic mouse models, we found that NFTs, but not Aβ plaques, display a 
+senescence-like phenotype. Cdkn2a transcript level, a hallmark measure of 
+senescence, directly correlated with brain atrophy and NFT burden in mice. This 
+relationship extended to postmortem brain tissue from humans with PSP to 
+indicate a phenomenon common to tau toxicity. Tau transgenic mice with 
+late-stage pathology were treated with senolytics to remove senescent cells. 
+Despite the advanced age and disease progression, MRI brain imaging and 
+histopathological analyses indicated a reduction in total NFT density, neuron 
+loss, and ventricular enlargement. Collectively, these findings indicate a 
+strong association between the presence of NFTs and cellular senescence in the 
+brain, which contributes to neurodegeneration. Given the prevalence of tau 
+protein deposition among neurodegenerative diseases, these findings have broad 
+implications for understanding, and potentially treating, dozens of brain 
+diseases.
+
+© 2018 The Authors. Aging Cell published by the Anatomical Society and John 
+Wiley & Sons Ltd.
+
+DOI: 10.1111/acel.12840
+PMCID: PMC6260915
+PMID: 30126037 [Indexed for MEDLINE]
